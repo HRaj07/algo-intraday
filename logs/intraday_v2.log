@@ -16003,3 +16003,24 @@
 2026-11-30 11:01:42 | INFO    | engine.paper_trader_v2 | FILLED HAL.NS @ Rs5213.0 | qty=66 notional=Rs344,058 friction=Rs376
 2026-11-30 11:01:42 | INFO    | engine.paper_trader_v2 | FILLED BHARATFORG.NS @ Rs1828.800048828125 | qty=203 notional=Rs371,246 friction=Rs402
 2026-11-30 11:01:43 | INFO    | __main__ | equity Rs959,479 | open 4 | pending 0 | closed 190 | WR 56.8% | PF 0.79 | friction Rs63,229
+2026-11-30 11:15:55 | INFO    | __main__ | ================================================================
+2026-11-30 11:15:55 | INFO    | __main__ | Scan | 2026-11-30 11:15 IST
+2026-11-30 11:16:07 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-11-30 11:16:11 | ERROR   | yfinance | 
+1 Failed download:
+2026-11-30 11:16:11 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-11-30 11:16:23 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-11-30 11:16:23 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-11-30 11:16:23 | INFO    | engine.paper_trader_v2 | EXIT ANGELONE.NS 605@Rs394.35 | P&L Rs+1,026 (+0.53R) | friction Rs275 | t1_vwap
+2026-11-30 11:16:23 | INFO    | engine.paper_trader_v2 | T1 ANGELONE.NS - half out at VWAP, stop to Rs393.13 (a real breakeven, not v1's entry+0.1R which locked in -0.17R)
+2026-11-30 11:16:23 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,921 risk per trade)
+2026-11-30 11:16:23 | INFO    | __main__ |   base 0.40%
+2026-11-30 11:16:23 | INFO    | __main__ |   performance x0.6: n=191, observed expectancy shrunk to -0.038R vs prior +0.125R -> trimming (0.60x)
+2026-11-30 11:16:23 | INFO    | __main__ |   drawdown    x0.52: drawdown 4.9% - sizing at 0.52x
+2026-11-30 11:16:23 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-11-30 11:16:23 | INFO    | __main__ | strategy: MOM-v3
+2026-11-30 11:16:23 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-11-30 11:16:24 | INFO    | engine.paper_trader_v2 | ORDER REJECTED CDSL.NS: at max concurrent positions (3)
+2026-11-30 11:16:24 | INFO    | engine.paper_trader_v2 | ORDER REJECTED ANGELONE.NS: at max concurrent positions (3)
+2026-11-30 11:16:24 | INFO    | engine.paper_trader_v2 | ORDER REJECTED BHARATFORG.NS: already holding this name
+2026-11-30 11:16:24 | INFO    | __main__ | equity Rs960,380 | open 3 | pending 0 | closed 191 | WR 57.1% | PF 0.8 | friction Rs63,504

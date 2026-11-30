@@ -1,48 +1,8 @@
 {
-  "cash": 697261.7569157036,
+  "cash": 745743.9180417378,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
-    "ANGELONE.NS": {
-      "ticker": "ANGELONE.NS",
-      "direction": "LONG",
-      "entry_price": 392.20001220703125,
-      "qty": 605,
-      "qty_open": 605,
-      "stop_loss": 389.03,
-      "initial_stop": 389.03,
-      "t1": 394.35,
-      "t2": 398.33,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 3.17,
-      "atr": 3.17,
-      "margin": 47456.20147705078,
-      "entry_cost": 63.32226432233581,
-      "bars_held": 3,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-11-30 10:15:56 IST",
-      "predicted_rr": null,
-      "entry_rsi": 75.0,
-      "entry_deviation_pct": 1.076,
-      "entry_atr_pct": 0.808,
-      "entry_rvol": 3.23,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 27.58,
-      "entry_stop_pct": 0.808,
-      "nifty_at_entry": 25806.94921875,
-      "mfe_price": 394.29998779296875,
-      "mae_price": 392.0
-    },
     "OFSS.NS": {
       "ticker": "OFSS.NS",
       "direction": "LONG",
@@ -67,7 +27,7 @@
       "atr": 50.11,
       "margin": 72230.40000000001,
       "entry_cost": 84.059011712,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 10:31:26 IST",
@@ -107,7 +67,7 @@
       "atr": 28.71,
       "margin": 68811.6,
       "entry_cost": 81.197373548,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 11:01:08 IST",
@@ -120,8 +80,8 @@
       "entry_turnover_cr": 23.96,
       "entry_stop_pct": 0.551,
       "nifty_at_entry": 25833.400390625,
-      "mfe_price": 5213.0,
-      "mae_price": 5213.0
+      "mfe_price": 5218.7998046875,
+      "mae_price": 5203.60009765625
     },
     "BHARATFORG.NS": {
       "ticker": "BHARATFORG.NS",
@@ -147,7 +107,7 @@
       "atr": 9.45,
       "margin": 74249.28198242188,
       "entry_cost": 85.74887649774658,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 11:01:08 IST",
@@ -160,23 +120,35 @@
       "entry_turnover_cr": 7.82,
       "entry_stop_pct": 0.517,
       "nifty_at_entry": 25833.400390625,
-      "mfe_price": 1828.800048828125,
+      "mfe_price": 1832.199951171875,
       "mae_price": 1828.800048828125
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "ANGELONE.NS": {
-      "close": 394.1499938964844,
-      "high": 394.29998779296875,
-      "low": 394.0,
-      "as_of": "2026-11-30T11:01:08.175055+05:30"
+      "close": 395.8999938964844,
+      "high": 395.8999938964844,
+      "low": 395.8999938964844,
+      "as_of": "2026-11-30T11:15:55.933922+05:30"
     },
     "OFSS.NS": {
-      "close": 9459.0,
-      "high": 9465.5,
-      "low": 9456.5,
-      "as_of": "2026-11-30T11:01:08.175055+05:30"
+      "close": 9462.0,
+      "high": 9478.0,
+      "low": 9460.5,
+      "as_of": "2026-11-30T11:15:55.933922+05:30"
+    },
+    "BHARATFORG.NS": {
+      "close": 1832.199951171875,
+      "high": 1832.199951171875,
+      "low": 1832.199951171875,
+      "as_of": "2026-11-30T11:15:55.933922+05:30"
+    },
+    "HAL.NS": {
+      "close": 5216.7998046875,
+      "high": 5218.7998046875,
+      "low": 5203.60009765625,
+      "as_of": "2026-11-30T11:15:55.933922+05:30"
     }
   },
   "trade_history": [
@@ -4169,6 +4141,27 @@
       "entry_rvol": 2.06,
       "entry_turnover_cr": 4.35,
       "entry_stop_pct": 0.598
+    },
+    {
+      "ticker": "ANGELONE.NS",
+      "direction": "LONG",
+      "entry_price": 392.20001220703125,
+      "exit_price": 394.35,
+      "qty": 605,
+      "pnl": 1025.96,
+      "R_multiple": 0.53,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 274.78,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-11-30 10:15:56 IST",
+      "exit_time": "2026-11-30 11:15:55 IST",
+      "entry_rsi": 75.0,
+      "entry_deviation_pct": 1.076,
+      "entry_atr_pct": 0.808,
+      "entry_rvol": 3.23,
+      "entry_turnover_cr": 27.58,
+      "entry_stop_pct": 0.808
     }
   ],
   "daily_entry_count": {
@@ -4211,7 +4204,7 @@
     "2026-11-27": 8,
     "2026-11-30": 4
   },
-  "total_pnl": -39990.75962482493,
+  "total_pnl": -38964.79997584166,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
