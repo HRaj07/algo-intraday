@@ -1,5 +1,5 @@
 {
-  "cash": 745743.9180417378,
+  "cash": 748121.9511325177,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 50.11,
       "margin": 72230.40000000001,
       "entry_cost": 84.059011712,
-      "bars_held": 4,
+      "bars_held": 5,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 10:31:26 IST",
@@ -42,46 +42,6 @@
       "nifty_at_entry": 25847.5,
       "mfe_price": 9504.0,
       "mae_price": 9456.5
-    },
-    "HAL.NS": {
-      "ticker": "HAL.NS",
-      "direction": "LONG",
-      "entry_price": 5213.0,
-      "qty": 66,
-      "qty_open": 66,
-      "stop_loss": 5184.28,
-      "initial_stop": 5184.28,
-      "t1": 5245.59,
-      "t2": 5271.72,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 28.72,
-      "atr": 28.71,
-      "margin": 68811.6,
-      "entry_cost": 81.197373548,
-      "bars_held": 2,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-11-30 11:01:08 IST",
-      "predicted_rr": null,
-      "entry_rsi": 75.5,
-      "entry_deviation_pct": 0.937,
-      "entry_atr_pct": 0.551,
-      "entry_rvol": 2.87,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 23.96,
-      "entry_stop_pct": 0.551,
-      "nifty_at_entry": 25833.400390625,
-      "mfe_price": 5243.5,
-      "mae_price": 5203.60009765625
     },
     "BHARATFORG.NS": {
       "ticker": "BHARATFORG.NS",
@@ -107,7 +67,7 @@
       "atr": 9.45,
       "margin": 74249.28198242188,
       "entry_cost": 85.74887649774658,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 11:01:08 IST",
@@ -120,29 +80,69 @@
       "entry_turnover_cr": 7.82,
       "entry_stop_pct": 0.517,
       "nifty_at_entry": 25833.400390625,
-      "mfe_price": 1835.5,
+      "mfe_price": 1837.5,
       "mae_price": 1828.800048828125
+    },
+    "HAL.NS": {
+      "ticker": "HAL.NS",
+      "direction": "LONG",
+      "entry_price": 5246.7001953125,
+      "qty": 65,
+      "qty_open": 65,
+      "stop_loss": 5217.16,
+      "initial_stop": 5217.16,
+      "t1": 5279.39,
+      "t2": 5306.96,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 29.54,
+      "atr": 29.53,
+      "margin": 68207.1025390625,
+      "entry_cost": 80.69139103827149,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-11-30 11:45:59 IST",
+      "predicted_rr": null,
+      "entry_rsi": 77.5,
+      "entry_deviation_pct": 1.155,
+      "entry_atr_pct": 0.563,
+      "entry_rvol": 2.69,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 27.52,
+      "entry_stop_pct": 0.563,
+      "nifty_at_entry": 25840.0,
+      "mfe_price": 5246.7001953125,
+      "mae_price": 5246.7001953125
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "OFSS.NS": {
-      "close": 9479.5,
-      "high": 9482.0,
-      "low": 9475.0,
-      "as_of": "2026-11-30T11:31:25.824236+05:30"
+      "close": 9490.0,
+      "high": 9490.0,
+      "low": 9484.0,
+      "as_of": "2026-11-30T11:45:59.725110+05:30"
     },
     "BHARATFORG.NS": {
-      "close": 1835.5,
-      "high": 1835.5,
-      "low": 1834.5,
-      "as_of": "2026-11-30T11:31:25.824236+05:30"
+      "close": 1836.9000244140625,
+      "high": 1837.5,
+      "low": 1836.300048828125,
+      "as_of": "2026-11-30T11:45:59.725110+05:30"
     },
     "HAL.NS": {
-      "close": 5241.10009765625,
-      "high": 5243.5,
-      "low": 5239.5,
-      "as_of": "2026-11-30T11:31:25.824236+05:30"
+      "close": 5240.60009765625,
+      "high": 5246.7001953125,
+      "low": 5239.10009765625,
+      "as_of": "2026-11-30T11:45:59.725110+05:30"
     }
   },
   "trade_history": [
@@ -4156,6 +4156,27 @@
       "entry_rvol": 3.23,
       "entry_turnover_cr": 27.58,
       "entry_stop_pct": 0.808
+    },
+    {
+      "ticker": "HAL.NS",
+      "direction": "LONG",
+      "entry_price": 5213.0,
+      "exit_price": 5245.59,
+      "qty": 66,
+      "pnl": 1773.54,
+      "R_multiple": 0.94,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 377.4,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-11-30 11:01:08 IST",
+      "exit_time": "2026-11-30 11:45:59 IST",
+      "entry_rsi": 75.5,
+      "entry_deviation_pct": 0.937,
+      "entry_atr_pct": 0.551,
+      "entry_rvol": 2.87,
+      "entry_turnover_cr": 23.96,
+      "entry_stop_pct": 0.551
     }
   ],
   "daily_entry_count": {
@@ -4196,16 +4217,16 @@
     "2026-11-25": 6,
     "2026-11-26": 5,
     "2026-11-27": 8,
-    "2026-11-30": 4
+    "2026-11-30": 5
   },
-  "total_pnl": -38964.79997584166,
+  "total_pnl": -37191.26434599929,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
-    "performance_reason": "n=190, observed expectancy shrunk to -0.040R vs prior +0.125R -> trimming (0.60x)",
-    "drawdown_scalar": 0.506,
-    "drawdown_reason": "drawdown 5.0% - sizing at 0.51x",
-    "raw_pct": 0.00121,
+    "performance_reason": "n=192, observed expectancy shrunk to -0.034R vs prior +0.125R -> trimming (0.60x)",
+    "drawdown_scalar": 0.579,
+    "drawdown_reason": "drawdown 4.5% - sizing at 0.58x",
+    "raw_pct": 0.00139,
     "final_pct": 0.002,
     "clamped": true
   },
@@ -4299,6 +4320,12 @@
       "pf": 0.815,
       "n": 30,
       "trade_count": 171
+    },
+    {
+      "date": "2026-11-30",
+      "pf": 0.845,
+      "n": 30,
+      "trade_count": 192
     }
   ]
 }

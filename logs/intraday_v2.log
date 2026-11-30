@@ -16041,3 +16041,26 @@
 2026-11-30 11:32:01 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-11-30 11:32:02 | INFO    | engine.paper_trader_v2 | ORDER REJECTED CDSL.NS: at max concurrent positions (3)
 2026-11-30 11:32:02 | INFO    | __main__ | equity Rs963,319 | open 3 | pending 0 | closed 191 | WR 57.1% | PF 0.8 | friction Rs63,504
+2026-11-30 11:45:59 | INFO    | __main__ | ================================================================
+2026-11-30 11:45:59 | INFO    | __main__ | Scan | 2026-11-30 11:45 IST
+2026-11-30 11:46:17 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-11-30 11:46:19 | ERROR   | yfinance | 
+1 Failed download:
+2026-11-30 11:46:19 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-11-30 11:46:35 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-11-30 11:46:35 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-11-30 11:46:35 | INFO    | engine.paper_trader_v2 | EXIT HAL.NS 66@Rs5245.59 | P&L Rs+1,774 (+0.94R) | friction Rs377 | t1_vwap
+2026-11-30 11:46:35 | INFO    | engine.paper_trader_v2 | T1 HAL.NS - half out at VWAP, stop to Rs5223.0 (a real breakeven, not v1's entry+0.1R which locked in -0.17R)
+2026-11-30 11:46:35 | WARNING | engine.risk_manager | KILL SWITCH (paper - continuing): rolling 30-trade PF 0.85 < 0.85 - edge has degraded, manual restart required
+2026-11-30 11:46:35 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,928 risk per trade)
+2026-11-30 11:46:35 | INFO    | __main__ |   base 0.40%
+2026-11-30 11:46:35 | INFO    | __main__ |   performance x0.6: n=192, observed expectancy shrunk to -0.034R vs prior +0.125R -> trimming (0.60x)
+2026-11-30 11:46:35 | INFO    | __main__ |   drawdown    x0.579: drawdown 4.5% - sizing at 0.58x
+2026-11-30 11:46:35 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-11-30 11:46:35 | INFO    | __main__ | strategy: MOM-v3
+2026-11-30 11:46:35 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-11-30 11:46:36 | INFO    | engine.paper_trader_v2 | ORDER REJECTED SONACOMS.NS: already hold 1 position(s) in AUTO
+2026-11-30 11:46:36 | INFO    | engine.paper_trader_v2 | ORDER HAL.NS market buy at next open (ref Rs5247.9, SL 0.563%, RSI 77.5, rvol 2.69)
+2026-11-30 11:46:36 | INFO    | engine.paper_trader_v2 | ORDER REJECTED BHARATFORG.NS: already holding this name
+2026-11-30 11:46:36 | INFO    | engine.paper_trader_v2 | FILLED HAL.NS @ Rs5246.7001953125 | qty=65 notional=Rs341,036 friction=Rs373
+2026-11-30 11:46:36 | INFO    | __main__ | equity Rs963,525 | open 3 | pending 0 | closed 192 | WR 57.3% | PF 0.81 | friction Rs63,881
