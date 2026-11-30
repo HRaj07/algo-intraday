@@ -15949,3 +15949,21 @@
 2026-11-30 10:16:49 | INFO    | engine.paper_trader_v2 | ORDER ANGELONE.NS market buy at next open (ref Rs392.0, SL 0.808%, RSI 75.0, rvol 3.23)
 2026-11-30 10:16:49 | INFO    | engine.paper_trader_v2 | FILLED ANGELONE.NS @ Rs392.20001220703125 | qty=605 notional=Rs237,281 friction=Rs274
 2026-11-30 10:16:49 | INFO    | __main__ | equity Rs960,009 | open 1 | pending 0 | closed 190 | WR 56.8% | PF 0.79 | friction Rs63,229
+2026-11-30 10:31:26 | INFO    | __main__ | ================================================================
+2026-11-30 10:31:26 | INFO    | __main__ | Scan | 2026-11-30 10:31 IST
+2026-11-30 10:31:41 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-11-30 10:31:47 | ERROR   | yfinance | 
+1 Failed download:
+2026-11-30 10:31:47 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-11-30 10:32:04 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-11-30 10:32:04 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-11-30 10:32:04 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,920 risk per trade)
+2026-11-30 10:32:04 | INFO    | __main__ |   base 0.40%
+2026-11-30 10:32:04 | INFO    | __main__ |   performance x0.6: n=190, observed expectancy shrunk to -0.040R vs prior +0.125R -> trimming (0.60x)
+2026-11-30 10:32:04 | INFO    | __main__ |   drawdown    x0.516: drawdown 4.9% - sizing at 0.52x
+2026-11-30 10:32:04 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-11-30 10:32:04 | INFO    | __main__ | strategy: MOM-v3
+2026-11-30 10:32:04 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-11-30 10:32:04 | INFO    | engine.paper_trader_v2 | ORDER OFSS.NS market buy at next open (ref Rs9500.0, SL 0.527%, RSI 70.5, rvol 3.8)
+2026-11-30 10:32:04 | INFO    | engine.paper_trader_v2 | FILLED OFSS.NS @ Rs9504.0 | qty=38 notional=Rs361,152 friction=Rs392
+2026-11-30 10:32:05 | INFO    | __main__ | equity Rs960,100 | open 2 | pending 0 | closed 190 | WR 56.8% | PF 0.79 | friction Rs63,229
