@@ -27,7 +27,7 @@
       "atr": 50.11,
       "margin": 72230.40000000001,
       "entry_cost": 84.059011712,
-      "bars_held": 9,
+      "bars_held": 10,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 10:31:26 IST",
@@ -47,10 +47,10 @@
   "pending_orders": {},
   "last_known_price": {
     "OFSS.NS": {
-      "close": 9482.5,
-      "high": 9482.5,
-      "low": 9479.5,
-      "as_of": "2026-11-30T12:45:52.633603+05:30"
+      "close": 9489.0,
+      "high": 9492.5,
+      "low": 9489.0,
+      "as_of": "2026-11-30T13:01:12.876555+05:30"
     }
   },
   "trade_history": [
