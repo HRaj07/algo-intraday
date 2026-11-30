@@ -16086,3 +16086,21 @@
 2026-11-30 12:01:42 | INFO    | engine.paper_trader_v2 | ORDER REJECTED HAL.NS: max 2 entries per day for HAL.NS
 2026-11-30 12:01:42 | INFO    | engine.paper_trader_v2 | ORDER REJECTED SONACOMS.NS: at max entries per day (5)
 2026-11-30 12:01:42 | INFO    | __main__ | equity Rs965,284 | open 1 | pending 0 | closed 194 | WR 57.7% | PF 0.83 | friction Rs64,659
+2026-11-30 12:15:55 | INFO    | __main__ | ================================================================
+2026-11-30 12:15:55 | INFO    | __main__ | Scan | 2026-11-30 12:15 IST
+2026-11-30 12:16:15 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-11-30 12:16:15 | ERROR   | yfinance | 
+1 Failed download:
+2026-11-30 12:16:15 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-11-30 12:16:30 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-11-30 12:16:30 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-11-30 12:16:30 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,931 risk per trade)
+2026-11-30 12:16:30 | INFO    | __main__ |   base 0.40%
+2026-11-30 12:16:30 | INFO    | __main__ |   performance x0.6: n=194, observed expectancy shrunk to -0.026R vs prior +0.125R -> trimming (0.60x)
+2026-11-30 12:16:30 | INFO    | __main__ |   drawdown    x0.604: drawdown 4.4% - sizing at 0.60x
+2026-11-30 12:16:30 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-11-30 12:16:30 | INFO    | __main__ | strategy: MOM-v3
+2026-11-30 12:16:30 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-11-30 12:16:31 | INFO    | engine.paper_trader_v2 | ORDER REJECTED SONACOMS.NS: at max entries per day (5)
+2026-11-30 12:16:31 | INFO    | engine.paper_trader_v2 | ORDER REJECTED HAL.NS: max 2 entries per day for HAL.NS
+2026-11-30 12:16:31 | INFO    | __main__ | equity Rs965,436 | open 1 | pending 0 | closed 194 | WR 57.7% | PF 0.83 | friction Rs64,659
