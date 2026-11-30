@@ -16283,3 +16283,13 @@
 2026-11-30 15:01:46 | INFO    | __main__ | strategy: MOM-v3
 2026-11-30 15:01:46 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-11-30 15:01:46 | INFO    | __main__ | equity Rs968,064 | open 0 | pending 0 | closed 195 | WR 57.9% | PF 0.83 | friction Rs65,053
+2026-11-30 15:15:58 | INFO    | __main__ | ================================================================
+2026-11-30 15:15:58 | INFO    | __main__ | Scan | 2026-11-30 15:15 IST
+2026-11-30 15:16:11 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-11-30 15:16:15 | ERROR   | yfinance | 
+1 Failed download:
+2026-11-30 15:16:15 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-11-30 15:16:27 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-11-30 15:16:27 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-11-30 15:16:27 | INFO    | __main__ | EOD: {'equity': 968063.79, 'cash': 968063.79, 'open_positions': 0, 'pending_orders': 0, 'closed_trades': 195, 'win_rate_pct': 57.9, 'profit_factor': 0.83, 'total_friction': 65052.61, 'total_pnl': -31936.21, 'return_pct': -3.19}
+2026-11-30 15:16:27 | WARNING | __main__ | KILL SWITCH has tripped 16x in paper mode; latest {'date': '2026-11-30', 'pf': 0.845, 'n': 30, 'trade_count': 192} - live mode would be HALTED
