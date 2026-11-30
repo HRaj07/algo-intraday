@@ -27,7 +27,7 @@
       "atr": 50.11,
       "margin": 72230.40000000001,
       "entry_cost": 84.059011712,
-      "bars_held": 3,
+      "bars_held": 4,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 10:31:26 IST",
@@ -67,7 +67,7 @@
       "atr": 28.71,
       "margin": 68811.6,
       "entry_cost": 81.197373548,
-      "bars_held": 1,
+      "bars_held": 2,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 11:01:08 IST",
@@ -80,7 +80,7 @@
       "entry_turnover_cr": 23.96,
       "entry_stop_pct": 0.551,
       "nifty_at_entry": 25833.400390625,
-      "mfe_price": 5218.7998046875,
+      "mfe_price": 5243.5,
       "mae_price": 5203.60009765625
     },
     "BHARATFORG.NS": {
@@ -107,7 +107,7 @@
       "atr": 9.45,
       "margin": 74249.28198242188,
       "entry_cost": 85.74887649774658,
-      "bars_held": 1,
+      "bars_held": 2,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-11-30 11:01:08 IST",
@@ -120,35 +120,29 @@
       "entry_turnover_cr": 7.82,
       "entry_stop_pct": 0.517,
       "nifty_at_entry": 25833.400390625,
-      "mfe_price": 1832.199951171875,
+      "mfe_price": 1835.5,
       "mae_price": 1828.800048828125
     }
   },
   "pending_orders": {},
   "last_known_price": {
-    "ANGELONE.NS": {
-      "close": 395.8999938964844,
-      "high": 395.8999938964844,
-      "low": 395.8999938964844,
-      "as_of": "2026-11-30T11:15:55.933922+05:30"
-    },
     "OFSS.NS": {
-      "close": 9462.0,
-      "high": 9478.0,
-      "low": 9460.5,
-      "as_of": "2026-11-30T11:15:55.933922+05:30"
+      "close": 9479.5,
+      "high": 9482.0,
+      "low": 9475.0,
+      "as_of": "2026-11-30T11:31:25.824236+05:30"
     },
     "BHARATFORG.NS": {
-      "close": 1832.199951171875,
-      "high": 1832.199951171875,
-      "low": 1832.199951171875,
-      "as_of": "2026-11-30T11:15:55.933922+05:30"
+      "close": 1835.5,
+      "high": 1835.5,
+      "low": 1834.5,
+      "as_of": "2026-11-30T11:31:25.824236+05:30"
     },
     "HAL.NS": {
-      "close": 5216.7998046875,
-      "high": 5218.7998046875,
-      "low": 5203.60009765625,
-      "as_of": "2026-11-30T11:15:55.933922+05:30"
+      "close": 5241.10009765625,
+      "high": 5243.5,
+      "low": 5239.5,
+      "as_of": "2026-11-30T11:31:25.824236+05:30"
     }
   },
   "trade_history": [
