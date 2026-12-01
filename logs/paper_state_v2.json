@@ -1,62 +1,15 @@
 {
-  "cash": 899852.4097271815,
+  "cash": 961245.2334339415,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
-  "positions": {
-    "SONACOMS.NS": {
-      "ticker": "SONACOMS.NS",
-      "direction": "LONG",
-      "entry_price": 941.8499755859375,
-      "qty": 338,
-      "qty_open": 338,
-      "stop_loss": 936.15,
-      "initial_stop": 936.15,
-      "t1": 947.25,
-      "t2": 952.99,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 5.7,
-      "atr": 5.69,
-      "margin": 63669.058349609375,
-      "entry_cost": 76.89291191037353,
-      "bars_held": 6,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-01 12:15:51 IST",
-      "predicted_rr": null,
-      "entry_rsi": 74.7,
-      "entry_deviation_pct": 1.595,
-      "entry_atr_pct": 0.605,
-      "entry_rvol": 3.47,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 6.48,
-      "entry_stop_pct": 0.605,
-      "nifty_at_entry": 25974.0,
-      "mfe_price": 943.0,
-      "mae_price": 936.6500244140625
-    }
-  },
+  "positions": {},
   "pending_orders": {},
   "last_known_price": {
-    "SYRMA.NS": {
-      "close": 1611.300048828125,
-      "high": 1611.5999755859375,
-      "low": 1611.0,
-      "as_of": "2026-12-01T13:45:55.270079+05:30"
-    },
     "SONACOMS.NS": {
-      "close": 938.5499877929688,
-      "high": 939.4000244140625,
-      "low": 938.4000244140625,
-      "as_of": "2026-12-01T13:45:55.270079+05:30"
+      "close": 934.9000244140625,
+      "high": 935.4000244140625,
+      "low": 934.0999755859375,
+      "as_of": "2026-12-01T14:01:18.470024+05:30"
     }
   },
   "trade_history": [
@@ -4196,6 +4149,27 @@
       "entry_rvol": 2.64,
       "entry_turnover_cr": 5.63,
       "entry_stop_pct": 0.655
+    },
+    {
+      "ticker": "SONACOMS.NS",
+      "direction": "LONG",
+      "entry_price": 941.8499755859375,
+      "exit_price": 936.15,
+      "qty": 338,
+      "pnl": -2276.23,
+      "R_multiple": -1.18,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 349.64,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-01 12:15:51 IST",
+      "exit_time": "2026-12-01 14:01:18 IST",
+      "entry_rsi": 74.7,
+      "entry_deviation_pct": 1.595,
+      "entry_atr_pct": 0.605,
+      "entry_rvol": 3.47,
+      "entry_turnover_cr": 6.48,
+      "entry_stop_pct": 0.605
     }
   ],
   "daily_entry_count": {
@@ -4239,7 +4213,7 @@
     "2026-11-30": 5,
     "2026-12-01": 3
   },
-  "total_pnl": -36478.53192321035,
+  "total_pnl": -38754.76656605981,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
