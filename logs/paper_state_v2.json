@@ -4,14 +4,7 @@
   "equity_peak": 1009622.2267159987,
   "positions": {},
   "pending_orders": {},
-  "last_known_price": {
-    "SONACOMS.NS": {
-      "close": 934.9000244140625,
-      "high": 935.4000244140625,
-      "low": 934.0999755859375,
-      "as_of": "2026-12-01T14:01:18.470024+05:30"
-    }
-  },
+  "last_known_price": {},
   "trade_history": [
     {
       "ticker": "SUNTV.NS",
