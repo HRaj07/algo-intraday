@@ -1094,3 +1094,4 @@
 {"time": "2026-12-01 09:15:56.697713+05:30", "strategy": "MOM-v3", "regime": "insufficient index bars", "scanned": 209, "signals": [], "rejects": {"regime gate closed": 209}, "near_misses": []}
 {"time": "2026-12-01 09:31:23.304114+05:30", "strategy": "MOM-v3", "regime": "insufficient index bars", "scanned": 209, "signals": [], "rejects": {"regime gate closed": 209}, "near_misses": []}
 {"time": "2026-12-01 09:45:50.159980+05:30", "strategy": "MOM-v3", "regime": "regime ok", "scanned": 209, "signals": [], "rejects": {"too few bars today": 209}, "near_misses": []}
+{"time": "2026-12-01 10:01:12.342127+05:30", "strategy": "MOM-v3", "regime": "regime ok", "scanned": 209, "signals": [], "rejects": {"too few bars today": 209}, "near_misses": []}
