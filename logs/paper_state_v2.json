@@ -27,7 +27,7 @@
       "atr": 10.62,
       "margin": 58752.600000000006,
       "entry_cost": 72.777688778,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-01 11:45:54 IST",
@@ -41,7 +41,7 @@
       "entry_stop_pct": 0.655,
       "nifty_at_entry": 25878.599609375,
       "mfe_price": 1623.0,
-      "mae_price": 1618.5999755859375
+      "mae_price": 1616.699951171875
     },
     "SONACOMS.NS": {
       "ticker": "SONACOMS.NS",
@@ -67,7 +67,7 @@
       "atr": 5.69,
       "margin": 63669.058349609375,
       "entry_cost": 76.89291191037353,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-01 12:15:51 IST",
@@ -81,16 +81,22 @@
       "entry_stop_pct": 0.605,
       "nifty_at_entry": 25974.0,
       "mfe_price": 941.8499755859375,
-      "mae_price": 941.8499755859375
+      "mae_price": 939.4500122070312
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "SYRMA.NS": {
-      "close": 1619.699951171875,
-      "high": 1619.9000244140625,
-      "low": 1618.800048828125,
-      "as_of": "2026-12-01T12:15:51.673606+05:30"
+      "close": 1616.800048828125,
+      "high": 1617.800048828125,
+      "low": 1616.699951171875,
+      "as_of": "2026-12-01T12:31:26.565360+05:30"
+    },
+    "SONACOMS.NS": {
+      "close": 940.8499755859375,
+      "high": 940.8499755859375,
+      "low": 939.4500122070312,
+      "as_of": "2026-12-01T12:31:26.565360+05:30"
     }
   },
   "trade_history": [
