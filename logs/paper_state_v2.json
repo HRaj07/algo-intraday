@@ -27,7 +27,7 @@
       "atr": 29.41,
       "margin": 70258.5,
       "entry_cost": 82.40847225499999,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-01 10:31:22 IST",
@@ -41,11 +41,18 @@
       "entry_stop_pct": 0.544,
       "nifty_at_entry": 25922.099609375,
       "mfe_price": 5404.5,
-      "mae_price": 5404.5
+      "mae_price": 5380.0
     }
   },
   "pending_orders": {},
-  "last_known_price": {},
+  "last_known_price": {
+    "HAL.NS": {
+      "close": 5383.0,
+      "high": 5389.0,
+      "low": 5380.0,
+      "as_of": "2026-12-01T10:45:57.030518+05:30"
+    }
+  },
   "trade_history": [
     {
       "ticker": "SUNTV.NS",
