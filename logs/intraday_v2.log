@@ -16399,3 +16399,21 @@
 2026-12-01 10:16:31 | INFO    | __main__ | strategy: MOM-v3
 2026-12-01 10:16:31 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-12-01 10:16:31 | INFO    | __main__ | equity Rs968,064 | open 0 | pending 0 | closed 195 | WR 57.9% | PF 0.83 | friction Rs65,053
+2026-12-01 10:31:22 | INFO    | __main__ | ================================================================
+2026-12-01 10:31:22 | INFO    | __main__ | Scan | 2026-12-01 10:31 IST
+2026-12-01 10:31:49 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-01 10:31:52 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-01 10:31:52 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-01 10:32:17 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-01 10:32:17 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-01 10:32:17 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,936 risk per trade)
+2026-12-01 10:32:17 | INFO    | __main__ |   base 0.40%
+2026-12-01 10:32:17 | INFO    | __main__ |   performance x0.6: n=195, observed expectancy shrunk to -0.022R vs prior +0.125R -> trimming (0.60x)
+2026-12-01 10:32:17 | INFO    | __main__ |   drawdown    x0.647: drawdown 4.1% - sizing at 0.65x
+2026-12-01 10:32:17 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-01 10:32:17 | INFO    | __main__ | strategy: MOM-v3
+2026-12-01 10:32:17 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-01 10:32:17 | INFO    | engine.paper_trader_v2 | ORDER HAL.NS market buy at next open (ref Rs5404.0, SL 0.544%, RSI 79.8, rvol 3.03)
+2026-12-01 10:32:17 | INFO    | engine.paper_trader_v2 | FILLED HAL.NS @ Rs5404.5 | qty=65 notional=Rs351,292 friction=Rs383
+2026-12-01 10:32:18 | INFO    | __main__ | equity Rs968,064 | open 1 | pending 0 | closed 195 | WR 57.9% | PF 0.83 | friction Rs65,053
