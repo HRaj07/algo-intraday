@@ -27,7 +27,7 @@
       "atr": 10.37,
       "margin": 66526.0,
       "entry_cost": 79.28425777999999,
-      "bars_held": 3,
+      "bars_held": 4,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-02 11:01:07 IST",
@@ -40,17 +40,17 @@
       "entry_turnover_cr": 3.76,
       "entry_stop_pct": 0.577,
       "nifty_at_entry": 25590.75,
-      "mfe_price": 1798.800048828125,
+      "mfe_price": 1799.5999755859375,
       "mae_price": 1788.9000244140625
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "IPCALAB.NS": {
-      "close": 1797.5,
-      "high": 1798.5,
-      "low": 1795.5999755859375,
-      "as_of": "2026-12-02T11:45:52.083902+05:30"
+      "close": 1798.300048828125,
+      "high": 1799.5999755859375,
+      "low": 1798.0,
+      "as_of": "2026-12-02T12:01:18.999830+05:30"
     }
   },
   "trade_history": [
