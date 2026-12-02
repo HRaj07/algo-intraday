@@ -1,5 +1,5 @@
 {
-  "cash": 897718.6116589883,
+  "cash": 823380.6116589883,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 10.67,
       "margin": 65156.40087890625,
       "entry_cost": 78.1378622276709,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-02 12:15:56 IST",
@@ -40,17 +40,57 @@
       "entry_turnover_cr": 3.74,
       "entry_stop_pct": 0.59,
       "nifty_at_entry": 25548.650390625,
-      "mfe_price": 1815.0,
+      "mfe_price": 1817.4000244140625,
       "mae_price": 1800.300048828125
+    },
+    "TRENT.NS": {
+      "ticker": "TRENT.NS",
+      "direction": "LONG",
+      "entry_price": 3410.0,
+      "qty": 109,
+      "qty_open": 109,
+      "stop_loss": 3392.44,
+      "initial_stop": 3392.44,
+      "t1": 3431.77,
+      "t2": 3446.46,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 17.56,
+      "atr": 17.58,
+      "margin": 74338.0,
+      "entry_cost": 85.82313614,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-02 13:01:15 IST",
+      "predicted_rr": null,
+      "entry_rsi": 72.5,
+      "entry_deviation_pct": 1.737,
+      "entry_atr_pct": 0.515,
+      "entry_rvol": 10.07,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 9.36,
+      "entry_stop_pct": 0.515,
+      "nifty_at_entry": 25623.44921875,
+      "mfe_price": 3410.0,
+      "mae_price": 3410.0
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "IPCALAB.NS": {
-      "close": 1812.4000244140625,
-      "high": 1815.0,
-      "low": 1812.0,
-      "as_of": "2026-12-02T12:45:57.528243+05:30"
+      "close": 1815.5999755859375,
+      "high": 1817.4000244140625,
+      "low": 1814.199951171875,
+      "as_of": "2026-12-02T13:01:15.887012+05:30"
     }
   },
   "trade_history": [
@@ -4274,16 +4314,16 @@
     "2026-11-27": 8,
     "2026-11-30": 5,
     "2026-12-01": 3,
-    "2026-12-02": 2
+    "2026-12-02": 3
   },
   "total_pnl": -37124.987462106714,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
     "performance_reason": "n=199, observed expectancy shrunk to -0.033R vs prior +0.125R -> trimming (0.60x)",
-    "drawdown_scalar": 0.562,
-    "drawdown_reason": "drawdown 4.6% - sizing at 0.56x",
-    "raw_pct": 0.00135,
+    "drawdown_scalar": 0.579,
+    "drawdown_reason": "drawdown 4.5% - sizing at 0.58x",
+    "raw_pct": 0.00139,
     "final_pct": 0.002,
     "clamped": true
   },
