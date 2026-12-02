@@ -17021,3 +17021,22 @@
 2026-12-02 13:32:02 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-12-02 13:32:03 | INFO    | engine.paper_trader_v2 | ORDER REJECTED TRENT.NS: already holding this name
 2026-12-02 13:32:03 | INFO    | __main__ | equity Rs962,063 | open 2 | pending 0 | closed 201 | WR 57.2% | PF 0.81 | friction Rs67,286
+2026-12-02 13:46:01 | INFO    | __main__ | ================================================================
+2026-12-02 13:46:01 | INFO    | __main__ | Scan | 2026-12-02 13:46 IST
+2026-12-02 13:46:16 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-02 13:46:19 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-02 13:46:19 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-02 13:46:33 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-02 13:46:33 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-02 13:46:34 | INFO    | engine.paper_trader_v2 | EXIT IPCALAB.NS 180@Rs1799.22 | P&L Rs-2,279 (-1.19R) | friction Rs357 | stop_loss
+2026-12-02 13:46:34 | INFO    | engine.paper_trader_v2 | EXIT TRENT.NS 100@Rs3452.59 | P&L Rs+1,672 (+0.87R) | friction Rs377 | t1_vwap
+2026-12-02 13:46:34 | INFO    | engine.paper_trader_v2 | T1 TRENT.NS - half out at VWAP, stop to Rs3438.72 (a real breakeven, not v1's entry+0.1R which locked in -0.17R)
+2026-12-02 13:46:34 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,924 risk per trade)
+2026-12-02 13:46:34 | INFO    | __main__ |   base 0.40%
+2026-12-02 13:46:34 | INFO    | __main__ |   performance x0.6: n=203, observed expectancy shrunk to -0.034R vs prior +0.125R -> trimming (0.60x)
+2026-12-02 13:46:34 | INFO    | __main__ |   drawdown    x0.546: drawdown 4.7% - sizing at 0.55x
+2026-12-02 13:46:34 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-02 13:46:34 | INFO    | __main__ | strategy: MOM-v3
+2026-12-02 13:46:34 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-02 13:46:34 | INFO    | __main__ | equity Rs961,904 | open 0 | pending 0 | closed 203 | WR 57.1% | PF 0.81 | friction Rs68,019
