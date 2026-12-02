@@ -27,7 +27,7 @@
       "atr": 10.37,
       "margin": 66526.0,
       "entry_cost": 79.28425777999999,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-02 11:01:07 IST",
@@ -47,10 +47,10 @@
   "pending_orders": {},
   "last_known_price": {
     "IPCALAB.NS": {
-      "close": 1793.300048828125,
-      "high": 1798.800048828125,
-      "low": 1788.9000244140625,
-      "as_of": "2026-12-02T11:31:31.968246+05:30"
+      "close": 1797.5,
+      "high": 1798.5,
+      "low": 1795.5999755859375,
+      "as_of": "2026-12-02T11:45:52.083902+05:30"
     }
   },
   "trade_history": [
