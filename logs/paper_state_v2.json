@@ -1,18 +1,18 @@
 {
-  "cash": 894719.2334339415,
+  "cash": 897718.6116589883,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
     "IPCALAB.NS": {
       "ticker": "IPCALAB.NS",
       "direction": "LONG",
-      "entry_price": 1798.0,
-      "qty": 185,
-      "qty_open": 185,
-      "stop_loss": 1787.63,
-      "initial_stop": 1787.63,
-      "t1": 1808.79,
-      "t2": 1818.75,
+      "entry_price": 1809.9000244140625,
+      "qty": 180,
+      "qty_open": 180,
+      "stop_loss": 1799.22,
+      "initial_stop": 1799.22,
+      "t1": 1821.16,
+      "t2": 1831.65,
       "t1_fraction": 1.0,
       "exit_cfg": {
         "hold_to_square_off": true,
@@ -23,34 +23,34 @@
       },
       "t1_done": false,
       "trailed": false,
-      "risk_per_share": 10.37,
-      "atr": 10.37,
-      "margin": 66526.0,
-      "entry_cost": 79.28425777999999,
-      "bars_held": 4,
+      "risk_per_share": 10.68,
+      "atr": 10.67,
+      "margin": 65156.40087890625,
+      "entry_cost": 78.1378622276709,
+      "bars_held": 0,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
-      "entry_time": "2026-12-02 11:01:07 IST",
+      "entry_time": "2026-12-02 12:15:56 IST",
       "predicted_rr": null,
-      "entry_rsi": 73.9,
-      "entry_deviation_pct": 1.316,
-      "entry_atr_pct": 0.577,
-      "entry_rvol": 2.14,
+      "entry_rsi": 74.4,
+      "entry_deviation_pct": 1.397,
+      "entry_atr_pct": 0.59,
+      "entry_rvol": 2.65,
       "entry_gap_pct": null,
-      "entry_turnover_cr": 3.76,
-      "entry_stop_pct": 0.577,
-      "nifty_at_entry": 25590.75,
-      "mfe_price": 1799.5999755859375,
-      "mae_price": 1788.9000244140625
+      "entry_turnover_cr": 3.74,
+      "entry_stop_pct": 0.59,
+      "nifty_at_entry": 25548.650390625,
+      "mfe_price": 1809.9000244140625,
+      "mae_price": 1809.9000244140625
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "IPCALAB.NS": {
-      "close": 1798.300048828125,
-      "high": 1799.5999755859375,
-      "low": 1798.0,
-      "as_of": "2026-12-02T12:01:18.999830+05:30"
+      "close": 1807.5,
+      "high": 1812.4000244140625,
+      "low": 1807.300048828125,
+      "as_of": "2026-12-02T12:15:56.545013+05:30"
     }
   },
   "trade_history": [
@@ -4211,6 +4211,27 @@
       "entry_rvol": 3.47,
       "entry_turnover_cr": 6.48,
       "entry_stop_pct": 0.605
+    },
+    {
+      "ticker": "IPCALAB.NS",
+      "direction": "LONG",
+      "entry_price": 1798.0,
+      "exit_price": 1808.79,
+      "qty": 185,
+      "pnl": 1629.78,
+      "R_multiple": 0.85,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 366.37,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-02 11:01:07 IST",
+      "exit_time": "2026-12-02 12:15:56 IST",
+      "entry_rsi": 73.9,
+      "entry_deviation_pct": 1.316,
+      "entry_atr_pct": 0.577,
+      "entry_rvol": 2.14,
+      "entry_turnover_cr": 3.76,
+      "entry_stop_pct": 0.577
     }
   ],
   "daily_entry_count": {
@@ -4253,16 +4274,16 @@
     "2026-11-27": 8,
     "2026-11-30": 5,
     "2026-12-01": 3,
-    "2026-12-02": 1
+    "2026-12-02": 2
   },
-  "total_pnl": -38754.76656605981,
+  "total_pnl": -37124.987462106714,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
-    "performance_reason": "n=198, observed expectancy shrunk to -0.036R vs prior +0.125R -> trimming (0.60x)",
-    "drawdown_scalar": 0.535,
-    "drawdown_reason": "drawdown 4.8% - sizing at 0.53x",
-    "raw_pct": 0.00128,
+    "performance_reason": "n=199, observed expectancy shrunk to -0.033R vs prior +0.125R -> trimming (0.60x)",
+    "drawdown_scalar": 0.562,
+    "drawdown_reason": "drawdown 4.6% - sizing at 0.56x",
+    "raw_pct": 0.00135,
     "final_pct": 0.002,
     "clamped": true
   },

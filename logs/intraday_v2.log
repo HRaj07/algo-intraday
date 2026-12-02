@@ -16911,3 +16911,23 @@
 2026-12-02 12:02:07 | INFO    | __main__ | strategy: MOM-v3
 2026-12-02 12:02:07 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-12-02 12:02:08 | INFO    | __main__ | equity Rs961,301 | open 1 | pending 0 | closed 198 | WR 57.1% | PF 0.81 | friction Rs66,110
+2026-12-02 12:15:56 | INFO    | __main__ | ================================================================
+2026-12-02 12:15:56 | INFO    | __main__ | Scan | 2026-12-02 12:15 IST
+2026-12-02 12:16:18 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-02 12:16:21 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-02 12:16:21 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-02 12:16:41 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-02 12:16:41 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-02 12:16:41 | INFO    | engine.paper_trader_v2 | EXIT IPCALAB.NS 185@Rs1808.79 | P&L Rs+1,630 (+0.85R) | friction Rs366 | t1_vwap
+2026-12-02 12:16:41 | INFO    | engine.paper_trader_v2 | T1 IPCALAB.NS - half out at VWAP, stop to Rs1801.53 (a real breakeven, not v1's entry+0.1R which locked in -0.17R)
+2026-12-02 12:16:42 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,926 risk per trade)
+2026-12-02 12:16:42 | INFO    | __main__ |   base 0.40%
+2026-12-02 12:16:42 | INFO    | __main__ |   performance x0.6: n=199, observed expectancy shrunk to -0.033R vs prior +0.125R -> trimming (0.60x)
+2026-12-02 12:16:42 | INFO    | __main__ |   drawdown    x0.562: drawdown 4.6% - sizing at 0.56x
+2026-12-02 12:16:42 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-02 12:16:42 | INFO    | __main__ | strategy: MOM-v3
+2026-12-02 12:16:42 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-02 12:16:42 | INFO    | engine.paper_trader_v2 | ORDER IPCALAB.NS market buy at next open (ref Rs1810.3, SL 0.59%, RSI 74.4, rvol 2.65)
+2026-12-02 12:16:43 | INFO    | engine.paper_trader_v2 | FILLED IPCALAB.NS @ Rs1809.9000244140625 | qty=180 notional=Rs325,782 friction=Rs358
+2026-12-02 12:16:43 | INFO    | __main__ | equity Rs962,443 | open 1 | pending 0 | closed 199 | WR 57.3% | PF 0.81 | friction Rs66,476
