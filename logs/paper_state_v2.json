@@ -27,7 +27,7 @@
       "atr": 22.96,
       "margin": 67396.0,
       "entry_cost": 80.01247388,
-      "bars_held": 4,
+      "bars_held": 5,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:15:56 IST",
@@ -40,7 +40,7 @@
       "entry_turnover_cr": 20.79,
       "entry_stop_pct": 0.565,
       "nifty_at_entry": 25600.0,
-      "mfe_price": 4069.0,
+      "mfe_price": 4077.0,
       "mae_price": 4041.0
     },
     "UNOMINDA.NS": {
@@ -67,7 +67,7 @@
       "atr": 9.24,
       "margin": 59874.88203125,
       "entry_cost": 73.71707250661719,
-      "bars_held": 3,
+      "bars_held": 4,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:31:23 IST",
@@ -80,7 +80,7 @@
       "entry_turnover_cr": 2.59,
       "entry_stop_pct": 0.642,
       "nifty_at_entry": 25597.900390625,
-      "mfe_price": 1440.800048828125,
+      "mfe_price": 1445.5999755859375,
       "mae_price": 1436.5999755859375
     },
     "MAXHEALTH.NS": {
@@ -107,7 +107,7 @@
       "atr": 5.69,
       "margin": 73230.1,
       "entry_cost": 84.895790603,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:45:54 IST",
@@ -120,29 +120,29 @@
       "entry_turnover_cr": 6.69,
       "entry_stop_pct": 0.524,
       "nifty_at_entry": 25576.400390625,
-      "mfe_price": 1089.699951171875,
+      "mfe_price": 1090.0,
       "mae_price": 1086.5
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4067.800048828125,
-      "high": 4068.89990234375,
-      "low": 4064.199951171875,
-      "as_of": "2026-12-03T11:15:58.157668+05:30"
+      "close": 4075.300048828125,
+      "high": 4077.0,
+      "low": 4073.10009765625,
+      "as_of": "2026-12-03T11:31:29.821151+05:30"
     },
     "UNOMINDA.NS": {
-      "close": 1440.699951171875,
-      "high": 1440.800048828125,
-      "low": 1440.199951171875,
-      "as_of": "2026-12-03T11:15:58.157668+05:30"
+      "close": 1445.0,
+      "high": 1445.5999755859375,
+      "low": 1444.9000244140625,
+      "as_of": "2026-12-03T11:31:29.821151+05:30"
     },
     "MAXHEALTH.NS": {
-      "close": 1089.5,
-      "high": 1089.699951171875,
-      "low": 1087.9000244140625,
-      "as_of": "2026-12-03T11:15:58.157668+05:30"
+      "close": 1089.5999755859375,
+      "high": 1090.0,
+      "low": 1089.5999755859375,
+      "as_of": "2026-12-03T11:31:29.821151+05:30"
     }
   },
   "trade_history": [
