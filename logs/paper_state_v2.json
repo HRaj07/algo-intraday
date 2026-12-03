@@ -1,5 +1,5 @@
 {
-  "cash": 816897.3458794944,
+  "cash": 780545.3865533225,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 22.96,
       "margin": 67396.0,
       "entry_cost": 80.01247388,
-      "bars_held": 11,
+      "bars_held": 12,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:15:56 IST",
@@ -67,7 +67,7 @@
       "atr": 5.69,
       "margin": 73230.1,
       "entry_cost": 84.895790603,
-      "bars_held": 9,
+      "bars_held": 10,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:45:54 IST",
@@ -82,21 +82,61 @@
       "nifty_at_entry": 25576.400390625,
       "mfe_price": 1090.0,
       "mae_price": 1082.0
+    },
+    "CYIENT.NS": {
+      "ticker": "CYIENT.NS",
+      "direction": "LONG",
+      "entry_price": 1317.0999755859375,
+      "qty": 138,
+      "qty_open": 138,
+      "stop_loss": 1303.27,
+      "initial_stop": 1303.27,
+      "t1": 1325.51,
+      "t2": 1345.27,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 13.83,
+      "atr": 13.84,
+      "margin": 36351.95932617188,
+      "entry_cost": 54.02768051478565,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-03 13:15:58 IST",
+      "predicted_rr": null,
+      "entry_rsi": 70.7,
+      "entry_deviation_pct": 1.453,
+      "entry_atr_pct": 1.05,
+      "entry_rvol": 4.92,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 2.66,
+      "entry_stop_pct": 1.05,
+      "nifty_at_entry": 25560.099609375,
+      "mfe_price": 1317.0999755859375,
+      "mae_price": 1317.0999755859375
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4065.0,
-      "high": 4066.89990234375,
-      "low": 4060.0,
-      "as_of": "2026-12-03T13:01:14.578886+05:30"
+      "close": 4071.5,
+      "high": 4073.0,
+      "low": 4070.0,
+      "as_of": "2026-12-03T13:15:58.142749+05:30"
     },
     "MAXHEALTH.NS": {
-      "close": 1087.5,
-      "high": 1087.9000244140625,
-      "low": 1085.5,
-      "as_of": "2026-12-03T13:01:14.578886+05:30"
+      "close": 1087.0,
+      "high": 1087.5,
+      "low": 1087.0,
+      "as_of": "2026-12-03T13:15:58.142749+05:30"
     }
   },
   "trade_history": [
@@ -4447,16 +4487,16 @@
     "2026-11-30": 5,
     "2026-12-01": 3,
     "2026-12-02": 5,
-    "2026-12-03": 4
+    "2026-12-03": 5
   },
   "total_pnl": -42476.55412050664,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
-    "performance_reason": "n=204, observed expectancy shrunk to -0.039R vs prior +0.125R -> trimming (0.60x)",
-    "drawdown_scalar": 0.508,
-    "drawdown_reason": "drawdown 4.9% - sizing at 0.51x",
-    "raw_pct": 0.00122,
+    "performance_reason": "n=205, observed expectancy shrunk to -0.043R vs prior +0.125R -> trimming (0.60x)",
+    "drawdown_scalar": 0.5,
+    "drawdown_reason": "drawdown 5.0% - sizing at 0.50x",
+    "raw_pct": 0.0012,
     "final_pct": 0.002,
     "clamped": true
   },
