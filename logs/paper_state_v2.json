@@ -1,5 +1,5 @@
 {
-  "cash": 855574.1915421571,
+  "cash": 892865.0739522205,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 22.96,
       "margin": 67396.0,
       "entry_cost": 80.01247388,
-      "bars_held": 16,
+      "bars_held": 17,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:15:56 IST",
@@ -42,61 +42,21 @@
       "nifty_at_entry": 25600.0,
       "mfe_price": 4079.800048828125,
       "mae_price": 4041.0
-    },
-    "CYIENT.NS": {
-      "ticker": "CYIENT.NS",
-      "direction": "LONG",
-      "entry_price": 1317.0999755859375,
-      "qty": 138,
-      "qty_open": 138,
-      "stop_loss": 1303.27,
-      "initial_stop": 1303.27,
-      "t1": 1325.51,
-      "t2": 1345.27,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 13.83,
-      "atr": 13.84,
-      "margin": 36351.95932617188,
-      "entry_cost": 54.02768051478565,
-      "bars_held": 4,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-03 13:15:58 IST",
-      "predicted_rr": null,
-      "entry_rsi": 70.7,
-      "entry_deviation_pct": 1.453,
-      "entry_atr_pct": 1.05,
-      "entry_rvol": 4.92,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 2.66,
-      "entry_stop_pct": 1.05,
-      "nifty_at_entry": 25560.099609375,
-      "mfe_price": 1320.0,
-      "mae_price": 1316.300048828125
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4058.800048828125,
-      "high": 4060.5,
-      "low": 4057.5,
-      "as_of": "2026-12-03T14:16:03.270958+05:30"
+      "close": 4061.800048828125,
+      "high": 4063.60009765625,
+      "low": 4058.199951171875,
+      "as_of": "2026-12-03T14:31:27.349136+05:30"
     },
     "CYIENT.NS": {
-      "close": 1318.9000244140625,
-      "high": 1320.0,
-      "low": 1318.800048828125,
-      "as_of": "2026-12-03T14:16:03.270958+05:30"
+      "close": 1328.800048828125,
+      "high": 1331.0,
+      "low": 1323.0,
+      "as_of": "2026-12-03T14:31:27.349136+05:30"
     }
   },
   "trade_history": [
@@ -4425,6 +4385,27 @@
       "entry_rvol": 2.54,
       "entry_turnover_cr": 6.69,
       "entry_stop_pct": 0.524
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "direction": "LONG",
+      "entry_price": 1317.0999755859375,
+      "exit_price": 1325.51,
+      "qty": 138,
+      "pnl": 938.92,
+      "R_multiple": 0.49,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 221.66,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-03 13:15:58 IST",
+      "exit_time": "2026-12-03 14:31:27 IST",
+      "entry_rsi": 70.7,
+      "entry_deviation_pct": 1.453,
+      "entry_atr_pct": 1.05,
+      "entry_rvol": 4.92,
+      "entry_turnover_cr": 2.66,
+      "entry_stop_pct": 1.05
     }
   ],
   "daily_entry_count": {
@@ -4470,7 +4451,7 @@
     "2026-12-02": 5,
     "2026-12-03": 5
   },
-  "total_pnl": -40677.84913167208,
+  "total_pnl": -39738.92604778052,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
