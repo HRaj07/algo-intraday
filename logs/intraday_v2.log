@@ -17573,3 +17573,14 @@
 2026-12-03 15:01:55 | INFO    | __main__ | strategy: MOM-v3
 2026-12-03 15:01:55 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-12-03 15:01:55 | INFO    | __main__ | equity Rs960,842 | open 1 | pending 0 | closed 207 | WR 57.0% | PF 0.81 | friction Rs69,186
+2026-12-03 15:15:55 | INFO    | __main__ | ================================================================
+2026-12-03 15:15:55 | INFO    | __main__ | Scan | 2026-12-03 15:15 IST
+2026-12-03 15:16:21 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-03 15:16:21 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-03 15:16:21 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-03 15:16:39 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-03 15:16:39 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-03 15:16:39 | INFO    | engine.paper_trader_v2 | EXIT MCX.NS 83@Rs4066.10009765625 | P&L Rs+137 (+0.07R) | friction Rs369 | square_off
+2026-12-03 15:16:39 | INFO    | __main__ | EOD: {'equity': 960398.03, 'cash': 960398.03, 'open_positions': 0, 'pending_orders': 0, 'closed_trades': 208, 'win_rate_pct': 57.2, 'profit_factor': 0.81, 'total_friction': 69555.03, 'total_pnl': -39601.97, 'return_pct': -3.96}
+2026-12-03 15:16:39 | WARNING | __main__ | KILL SWITCH has tripped 16x in paper mode; latest {'date': '2026-11-30', 'pf': 0.845, 'n': 30, 'trade_count': 192} - live mode would be HALTED

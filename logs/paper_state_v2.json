@@ -1,56 +1,15 @@
 {
-  "cash": 892865.0739522205,
+  "cash": 960398.0308398892,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
-  "positions": {
-    "MCX.NS": {
-      "ticker": "MCX.NS",
-      "direction": "LONG",
-      "entry_price": 4060.0,
-      "qty": 83,
-      "qty_open": 83,
-      "stop_loss": 4037.06,
-      "initial_stop": 4037.06,
-      "t1": 4085.37,
-      "t2": 4106.93,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 22.94,
-      "atr": 22.96,
-      "margin": 67396.0,
-      "entry_cost": 80.01247388,
-      "bars_held": 19,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-03 10:15:56 IST",
-      "predicted_rr": null,
-      "entry_rsi": 77.9,
-      "entry_deviation_pct": 1.114,
-      "entry_atr_pct": 0.565,
-      "entry_rvol": 2.98,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 20.79,
-      "entry_stop_pct": 0.565,
-      "nifty_at_entry": 25600.0,
-      "mfe_price": 4079.800048828125,
-      "mae_price": 4041.0
-    }
-  },
+  "positions": {},
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4067.0,
-      "high": 4068.199951171875,
+      "close": 4066.10009765625,
+      "high": 4066.10009765625,
       "low": 4066.10009765625,
-      "as_of": "2026-12-03T15:01:17.993187+05:30"
+      "as_of": "2026-12-03T15:15:55.422533+05:30"
     }
   },
   "trade_history": [
@@ -4400,6 +4359,27 @@
       "entry_rvol": 4.92,
       "entry_turnover_cr": 2.66,
       "entry_stop_pct": 1.05
+    },
+    {
+      "ticker": "MCX.NS",
+      "direction": "LONG",
+      "entry_price": 4060.0,
+      "exit_price": 4066.1,
+      "qty": 83,
+      "pnl": 136.96,
+      "R_multiple": 0.07,
+      "reason": "square_off",
+      "partial": false,
+      "friction": 369.35,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-03 10:15:56 IST",
+      "exit_time": "2026-12-03 15:15:55 IST",
+      "entry_rsi": 77.9,
+      "entry_deviation_pct": 1.114,
+      "entry_atr_pct": 0.565,
+      "entry_rvol": 2.98,
+      "entry_turnover_cr": 20.79,
+      "entry_stop_pct": 0.565
     }
   ],
   "daily_entry_count": {
@@ -4445,7 +4425,7 @@
     "2026-12-02": 5,
     "2026-12-03": 5
   },
-  "total_pnl": -39738.92604778052,
+  "total_pnl": -39601.96916011187,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
