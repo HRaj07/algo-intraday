@@ -17584,3 +17584,6 @@
 2026-12-03 15:16:39 | INFO    | engine.paper_trader_v2 | EXIT MCX.NS 83@Rs4066.10009765625 | P&L Rs+137 (+0.07R) | friction Rs369 | square_off
 2026-12-03 15:16:39 | INFO    | __main__ | EOD: {'equity': 960398.03, 'cash': 960398.03, 'open_positions': 0, 'pending_orders': 0, 'closed_trades': 208, 'win_rate_pct': 57.2, 'profit_factor': 0.81, 'total_friction': 69555.03, 'total_pnl': -39601.97, 'return_pct': -3.96}
 2026-12-03 15:16:39 | WARNING | __main__ | KILL SWITCH has tripped 16x in paper mode; latest {'date': '2026-11-30', 'pf': 0.845, 'n': 30, 'trade_count': 192} - live mode would be HALTED
+2026-12-03 15:31:31 | INFO    | __main__ | ================================================================
+2026-12-03 15:31:31 | INFO    | __main__ | Scan | 2026-12-03 15:31 IST
+2026-12-03 15:31:31 | INFO    | __main__ | outside NSE hours
