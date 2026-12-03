@@ -1,5 +1,5 @@
 {
-  "cash": 834633.3097307036,
+  "cash": 761403.2097307036,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 22.96,
       "margin": 67396.0,
       "entry_cost": 80.01247388,
-      "bars_held": 1,
+      "bars_held": 2,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:15:56 IST",
@@ -41,7 +41,7 @@
       "entry_stop_pct": 0.565,
       "nifty_at_entry": 25600.0,
       "mfe_price": 4060.0,
-      "mae_price": 4052.199951171875
+      "mae_price": 4041.0
     },
     "UNOMINDA.NS": {
       "ticker": "UNOMINDA.NS",
@@ -67,7 +67,7 @@
       "atr": 9.24,
       "margin": 59874.88203125,
       "entry_cost": 73.71707250661719,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:31:23 IST",
@@ -80,17 +80,63 @@
       "entry_turnover_cr": 2.59,
       "entry_stop_pct": 0.642,
       "nifty_at_entry": 25597.900390625,
-      "mfe_price": 1439.300048828125,
-      "mae_price": 1439.300048828125
+      "mfe_price": 1439.800048828125,
+      "mae_price": 1438.4000244140625
+    },
+    "MAXHEALTH.NS": {
+      "ticker": "MAXHEALTH.NS",
+      "direction": "LONG",
+      "entry_price": 1086.5,
+      "qty": 337,
+      "qty_open": 337,
+      "stop_loss": 1080.81,
+      "initial_stop": 1080.81,
+      "t1": 1093.02,
+      "t2": 1097.88,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 5.69,
+      "atr": 5.69,
+      "margin": 73230.1,
+      "entry_cost": 84.895790603,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-03 10:45:54 IST",
+      "predicted_rr": null,
+      "entry_rsi": 85.9,
+      "entry_deviation_pct": 0.991,
+      "entry_atr_pct": 0.524,
+      "entry_rvol": 2.54,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 6.69,
+      "entry_stop_pct": 0.524,
+      "nifty_at_entry": 25576.400390625,
+      "mfe_price": 1086.5,
+      "mae_price": 1086.5
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4056.39990234375,
-      "high": 4060.0,
-      "low": 4052.199951171875,
-      "as_of": "2026-12-03T10:31:23.625069+05:30"
+      "close": 4046.300048828125,
+      "high": 4049.5,
+      "low": 4041.0,
+      "as_of": "2026-12-03T10:45:54.747579+05:30"
+    },
+    "UNOMINDA.NS": {
+      "close": 1439.699951171875,
+      "high": 1439.800048828125,
+      "low": 1438.4000244140625,
+      "as_of": "2026-12-03T10:45:54.747579+05:30"
     }
   },
   "trade_history": [
@@ -4399,16 +4445,16 @@
     "2026-11-30": 5,
     "2026-12-01": 3,
     "2026-12-02": 5,
-    "2026-12-03": 2
+    "2026-12-03": 3
   },
   "total_pnl": -38095.808238047444,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
     "performance_reason": "n=203, observed expectancy shrunk to -0.034R vs prior +0.125R -> trimming (0.60x)",
-    "drawdown_scalar": 0.541,
-    "drawdown_reason": "drawdown 4.8% - sizing at 0.54x",
-    "raw_pct": 0.0013,
+    "drawdown_scalar": 0.528,
+    "drawdown_reason": "drawdown 4.8% - sizing at 0.53x",
+    "raw_pct": 0.00127,
     "final_pct": 0.002,
     "clamped": true
   },
