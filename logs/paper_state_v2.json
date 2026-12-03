@@ -1,5 +1,5 @@
 {
-  "cash": 761403.2097307036,
+  "cash": 819024.6286657301,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 22.96,
       "margin": 67396.0,
       "entry_cost": 80.01247388,
-      "bars_held": 7,
+      "bars_held": 8,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:15:56 IST",
@@ -40,48 +40,8 @@
       "entry_turnover_cr": 20.79,
       "entry_stop_pct": 0.565,
       "nifty_at_entry": 25600.0,
-      "mfe_price": 4077.0,
+      "mfe_price": 4079.800048828125,
       "mae_price": 4041.0
-    },
-    "UNOMINDA.NS": {
-      "ticker": "UNOMINDA.NS",
-      "direction": "LONG",
-      "entry_price": 1439.300048828125,
-      "qty": 208,
-      "qty_open": 208,
-      "stop_loss": 1430.06,
-      "initial_stop": 1430.06,
-      "t1": 1447.63,
-      "t2": 1457.48,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 9.24,
-      "atr": 9.24,
-      "margin": 59874.88203125,
-      "entry_cost": 73.71707250661719,
-      "bars_held": 6,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-03 10:31:23 IST",
-      "predicted_rr": null,
-      "entry_rsi": 85.4,
-      "entry_deviation_pct": 0.984,
-      "entry_atr_pct": 0.642,
-      "entry_rvol": 13.05,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 2.59,
-      "entry_stop_pct": 0.642,
-      "nifty_at_entry": 25597.900390625,
-      "mfe_price": 1445.5999755859375,
-      "mae_price": 1436.199951171875
     },
     "MAXHEALTH.NS": {
       "ticker": "MAXHEALTH.NS",
@@ -107,7 +67,7 @@
       "atr": 5.69,
       "margin": 73230.1,
       "entry_cost": 84.895790603,
-      "bars_held": 5,
+      "bars_held": 6,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:45:54 IST",
@@ -121,28 +81,28 @@
       "entry_stop_pct": 0.524,
       "nifty_at_entry": 25576.400390625,
       "mfe_price": 1090.0,
-      "mae_price": 1083.5
+      "mae_price": 1082.0
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4063.39990234375,
-      "high": 4063.39990234375,
-      "low": 4063.39990234375,
-      "as_of": "2026-12-03T12:01:16.045340+05:30"
+      "close": 4072.800048828125,
+      "high": 4079.800048828125,
+      "low": 4072.800048828125,
+      "as_of": "2026-12-03T12:15:58.605057+05:30"
     },
     "UNOMINDA.NS": {
-      "close": 1436.199951171875,
-      "high": 1436.199951171875,
-      "low": 1436.199951171875,
-      "as_of": "2026-12-03T12:01:16.045340+05:30"
+      "close": 1429.0,
+      "high": 1429.800048828125,
+      "low": 1427.0999755859375,
+      "as_of": "2026-12-03T12:15:58.605057+05:30"
     },
     "MAXHEALTH.NS": {
-      "close": 1083.5,
-      "high": 1083.5,
-      "low": 1083.5,
-      "as_of": "2026-12-03T12:01:16.045340+05:30"
+      "close": 1082.0,
+      "high": 1082.699951171875,
+      "low": 1082.0,
+      "as_of": "2026-12-03T12:15:58.605057+05:30"
     }
   },
   "trade_history": [
@@ -4408,6 +4368,27 @@
       "entry_rvol": 9.26,
       "entry_turnover_cr": 10.12,
       "entry_stop_pct": 0.557
+    },
+    {
+      "ticker": "UNOMINDA.NS",
+      "direction": "LONG",
+      "entry_price": 1439.300048828125,
+      "exit_price": 1430.06,
+      "qty": 208,
+      "pnl": -2253.46,
+      "R_multiple": -1.17,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 331.53,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-03 10:31:23 IST",
+      "exit_time": "2026-12-03 12:15:58 IST",
+      "entry_rsi": 85.4,
+      "entry_deviation_pct": 0.984,
+      "entry_atr_pct": 0.642,
+      "entry_rvol": 13.05,
+      "entry_turnover_cr": 2.59,
+      "entry_stop_pct": 0.642
     }
   ],
   "daily_entry_count": {
@@ -4453,7 +4434,7 @@
     "2026-12-02": 5,
     "2026-12-03": 3
   },
-  "total_pnl": -38095.808238047444,
+  "total_pnl": -40349.271334270954,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
