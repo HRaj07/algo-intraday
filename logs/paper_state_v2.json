@@ -1,5 +1,5 @@
 {
-  "cash": 780545.3865533225,
+  "cash": 855574.1915421571,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 22.96,
       "margin": 67396.0,
       "entry_cost": 80.01247388,
-      "bars_held": 14,
+      "bars_held": 15,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 10:15:56 IST",
@@ -42,46 +42,6 @@
       "nifty_at_entry": 25600.0,
       "mfe_price": 4079.800048828125,
       "mae_price": 4041.0
-    },
-    "MAXHEALTH.NS": {
-      "ticker": "MAXHEALTH.NS",
-      "direction": "LONG",
-      "entry_price": 1086.5,
-      "qty": 337,
-      "qty_open": 337,
-      "stop_loss": 1080.81,
-      "initial_stop": 1080.81,
-      "t1": 1093.02,
-      "t2": 1097.88,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 5.69,
-      "atr": 5.69,
-      "margin": 73230.1,
-      "entry_cost": 84.895790603,
-      "bars_held": 12,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-03 10:45:54 IST",
-      "predicted_rr": null,
-      "entry_rsi": 85.9,
-      "entry_deviation_pct": 0.991,
-      "entry_atr_pct": 0.524,
-      "entry_rvol": 2.54,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 6.69,
-      "entry_stop_pct": 0.524,
-      "nifty_at_entry": 25576.400390625,
-      "mfe_price": 1092.4000244140625,
-      "mae_price": 1082.0
     },
     "CYIENT.NS": {
       "ticker": "CYIENT.NS",
@@ -107,7 +67,7 @@
       "atr": 13.84,
       "margin": 36351.95932617188,
       "entry_cost": 54.02768051478565,
-      "bars_held": 2,
+      "bars_held": 3,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-03 13:15:58 IST",
@@ -121,28 +81,28 @@
       "entry_stop_pct": 1.05,
       "nifty_at_entry": 25560.099609375,
       "mfe_price": 1319.699951171875,
-      "mae_price": 1317.0999755859375
+      "mae_price": 1316.300048828125
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "MCX.NS": {
-      "close": 4066.5,
-      "high": 4069.800048828125,
-      "low": 4066.5,
-      "as_of": "2026-12-03T13:45:54.858096+05:30"
+      "close": 4060.800048828125,
+      "high": 4060.800048828125,
+      "low": 4058.199951171875,
+      "as_of": "2026-12-03T14:01:14.379122+05:30"
     },
     "MAXHEALTH.NS": {
-      "close": 1091.800048828125,
-      "high": 1092.4000244140625,
-      "low": 1091.4000244140625,
-      "as_of": "2026-12-03T13:45:54.858096+05:30"
+      "close": 1095.5,
+      "high": 1095.699951171875,
+      "low": 1095.199951171875,
+      "as_of": "2026-12-03T14:01:14.379122+05:30"
     },
     "CYIENT.NS": {
-      "close": 1319.699951171875,
-      "high": 1319.699951171875,
-      "low": 1319.699951171875,
-      "as_of": "2026-12-03T13:45:54.858096+05:30"
+      "close": 1318.5999755859375,
+      "high": 1318.5999755859375,
+      "low": 1316.300048828125,
+      "as_of": "2026-12-03T14:01:14.379122+05:30"
     }
   },
   "trade_history": [
@@ -4450,6 +4410,27 @@
       "entry_rvol": 9.81,
       "entry_turnover_cr": 2.1,
       "entry_stop_pct": 1.078
+    },
+    {
+      "ticker": "MAXHEALTH.NS",
+      "direction": "LONG",
+      "entry_price": 1086.5,
+      "exit_price": 1093.02,
+      "qty": 337,
+      "pnl": 1798.7,
+      "R_multiple": 0.94,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 398.54,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-03 10:45:54 IST",
+      "exit_time": "2026-12-03 14:01:14 IST",
+      "entry_rsi": 85.9,
+      "entry_deviation_pct": 0.991,
+      "entry_atr_pct": 0.524,
+      "entry_rvol": 2.54,
+      "entry_turnover_cr": 6.69,
+      "entry_stop_pct": 0.524
     }
   ],
   "daily_entry_count": {
@@ -4495,7 +4476,7 @@
     "2026-12-02": 5,
     "2026-12-03": 5
   },
-  "total_pnl": -42476.55412050664,
+  "total_pnl": -40677.84913167208,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
