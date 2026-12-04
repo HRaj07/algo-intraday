@@ -1,5 +1,5 @@
 {
-  "cash": 778374.8126697232,
+  "cash": 882871.1428655245,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 7.22,
       "margin": 76412.157421875,
       "entry_cost": 87.55926812683204,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:15:56 IST",
@@ -41,91 +41,30 @@
       "entry_stop_pct": 0.501,
       "nifty_at_entry": 25683.0,
       "mfe_price": 1447.199951171875,
-      "mae_price": 1447.199951171875
-    },
-    "LICHSGFIN.NS": {
-      "ticker": "LICHSGFIN.NS",
-      "direction": "LONG",
-      "entry_price": 616.7000122070312,
-      "qty": 393,
-      "qty_open": 393,
-      "stop_loss": 611.82,
-      "initial_stop": 611.82,
-      "t1": 619.9,
-      "t2": 625.95,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 4.88,
-      "atr": 4.87,
-      "margin": 48472.62095947266,
-      "entry_cost": 64.1730379217074,
-      "bars_held": 0,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-04 10:15:56 IST",
-      "predicted_rr": null,
-      "entry_rsi": 75.3,
-      "entry_deviation_pct": 1.699,
-      "entry_atr_pct": 0.791,
-      "entry_rvol": 13.04,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 4.56,
-      "entry_stop_pct": 0.791,
-      "nifty_at_entry": 25683.0,
-      "mfe_price": 616.7000122070312,
-      "mae_price": 616.7000122070312
-    },
-    "BANKINDIA.NS": {
-      "ticker": "BANKINDIA.NS",
-      "direction": "LONG",
-      "entry_price": 165.13999938964844,
-      "qty": 1730,
-      "qty_open": 1730,
-      "stop_loss": 164.03,
-      "initial_stop": 164.03,
-      "t1": 165.95,
-      "t2": 167.18,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 1.11,
-      "atr": 1.11,
-      "margin": 57138.43978881836,
-      "entry_cost": 71.42658825643463,
-      "bars_held": 0,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-04 10:15:56 IST",
-      "predicted_rr": null,
-      "entry_rsi": 70.8,
-      "entry_deviation_pct": 1.112,
-      "entry_atr_pct": 0.673,
-      "entry_rvol": 8.21,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 3.98,
-      "entry_stop_pct": 0.673,
-      "nifty_at_entry": 25683.0,
-      "mfe_price": 165.13999938964844,
-      "mae_price": 165.13999938964844
+      "mae_price": 1442.0
     }
   },
   "pending_orders": {},
-  "last_known_price": {},
+  "last_known_price": {
+    "BANKINDIA.NS": {
+      "close": 165.75,
+      "high": 165.99000549316406,
+      "low": 165.5500030517578,
+      "as_of": "2026-12-04T10:31:21.069637+05:30"
+    },
+    "AXISBANK.NS": {
+      "close": 1443.0999755859375,
+      "high": 1445.800048828125,
+      "low": 1442.0,
+      "as_of": "2026-12-04T10:31:21.069637+05:30"
+    },
+    "LICHSGFIN.NS": {
+      "close": 610.2000122070312,
+      "high": 610.2000122070312,
+      "low": 609.25,
+      "as_of": "2026-12-04T10:31:21.069637+05:30"
+    }
+  },
   "trade_history": [
     {
       "ticker": "SUNTV.NS",
@@ -4494,6 +4433,48 @@
       "entry_rvol": 2.98,
       "entry_turnover_cr": 20.79,
       "entry_stop_pct": 0.565
+    },
+    {
+      "ticker": "LICHSGFIN.NS",
+      "direction": "LONG",
+      "entry_price": 616.7000122070312,
+      "exit_price": 611.82,
+      "qty": 393,
+      "pnl": -2194.95,
+      "R_multiple": -1.14,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 277.1,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-04 10:15:56 IST",
+      "exit_time": "2026-12-04 10:31:21 IST",
+      "entry_rsi": 75.3,
+      "entry_deviation_pct": 1.699,
+      "entry_atr_pct": 0.791,
+      "entry_rvol": 13.04,
+      "entry_turnover_cr": 4.56,
+      "entry_stop_pct": 0.791
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "direction": "LONG",
+      "entry_price": 165.13999938964844,
+      "exit_price": 165.95,
+      "qty": 1730,
+      "pnl": 1080.22,
+      "R_multiple": 0.56,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 321.09,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-04 10:15:56 IST",
+      "exit_time": "2026-12-04 10:31:21 IST",
+      "entry_rsi": 70.8,
+      "entry_deviation_pct": 1.112,
+      "entry_atr_pct": 0.673,
+      "entry_rvol": 8.21,
+      "entry_turnover_cr": 3.98,
+      "entry_stop_pct": 0.673
     }
   ],
   "daily_entry_count": {
@@ -4540,7 +4521,7 @@
     "2026-12-03": 5,
     "2026-12-04": 3
   },
-  "total_pnl": -39601.96916011187,
+  "total_pnl": -40716.69971260164,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,

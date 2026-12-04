@@ -17710,3 +17710,26 @@
 2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | FILLED LICHSGFIN.NS @ Rs616.7000122070312 | qty=393 notional=Rs242,363 friction=Rs279
 2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | FILLED BANKINDIA.NS @ Rs165.13999938964844 | qty=1730 notional=Rs285,692 friction=Rs320
 2026-12-04 10:16:31 | INFO    | __main__ | equity Rs960,398 | open 3 | pending 0 | closed 208 | WR 57.2% | PF 0.81 | friction Rs69,555
+2026-12-04 10:31:21 | INFO    | __main__ | ================================================================
+2026-12-04 10:31:21 | INFO    | __main__ | Scan | 2026-12-04 10:31 IST
+2026-12-04 10:31:49 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-04 10:31:51 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-04 10:31:51 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-04 10:32:16 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-04 10:32:16 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-04 10:32:16 | INFO    | engine.paper_trader_v2 | EXIT LICHSGFIN.NS 393@Rs611.82 | P&L Rs-2,195 (-1.14R) | friction Rs277 | stop_loss
+2026-12-04 10:32:16 | INFO    | engine.paper_trader_v2 | EXIT BANKINDIA.NS 1730@Rs165.95 | P&L Rs+1,080 (+0.56R) | friction Rs321 | t1_vwap
+2026-12-04 10:32:16 | INFO    | engine.paper_trader_v2 | T1 BANKINDIA.NS - half out at VWAP, stop to Rs165.49 (a real breakeven, not v1's entry+0.1R which locked in -0.17R)
+2026-12-04 10:32:17 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,916 risk per trade)
+2026-12-04 10:32:17 | INFO    | __main__ |   base 0.40%
+2026-12-04 10:32:17 | INFO    | __main__ |   performance x0.6: n=210, observed expectancy shrunk to -0.039R vs prior +0.125R -> trimming (0.60x)
+2026-12-04 10:32:17 | INFO    | __main__ |   drawdown    x0.5: drawdown 5.1% - sizing at 0.50x
+2026-12-04 10:32:17 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-04 10:32:17 | INFO    | __main__ | strategy: MOM-v3
+2026-12-04 10:32:17 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-04 10:32:17 | INFO    | engine.paper_trader_v2 | ORDER REJECTED AXISBANK.NS: already holding this name
+2026-12-04 10:32:17 | INFO    | engine.paper_trader_v2 | ORDER REJECTED BANKBARODA.NS: already hold 1 position(s) in BANK
+2026-12-04 10:32:17 | INFO    | engine.paper_trader_v2 | ORDER REJECTED BANKINDIA.NS: already hold 1 position(s) in BANK
+2026-12-04 10:32:17 | INFO    | engine.paper_trader_v2 | ORDER REJECTED PNB.NS: already hold 1 position(s) in BANK
+2026-12-04 10:32:17 | INFO    | __main__ | equity Rs958,201 | open 1 | pending 0 | closed 210 | WR 57.1% | PF 0.81 | friction Rs70,153
