@@ -1,5 +1,5 @@
 {
-  "cash": 819136.3901832869,
+  "cash": 885526.9283078276,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 7.99,
       "margin": 69811.201171875,
       "entry_cost": 82.03406971689452,
-      "bars_held": 7,
+      "bars_held": 8,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -42,61 +42,21 @@
       "nifty_at_entry": 25776.900390625,
       "mfe_price": 1459.199951171875,
       "mae_price": 1452.0999755859375
-    },
-    "KOTAKBANK.NS": {
-      "ticker": "KOTAKBANK.NS",
-      "direction": "LONG",
-      "entry_price": 532.0,
-      "qty": 644,
-      "qty_open": 644,
-      "stop_loss": 529.27,
-      "initial_stop": 529.27,
-      "t1": 535.09,
-      "t2": 537.36,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 2.73,
-      "atr": 2.73,
-      "margin": 68521.6,
-      "entry_cost": 80.954634848,
-      "bars_held": 7,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-04 10:45:59 IST",
-      "predicted_rr": null,
-      "entry_rsi": 83.9,
-      "entry_deviation_pct": 1.239,
-      "entry_atr_pct": 0.513,
-      "entry_rvol": 2.94,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 20.77,
-      "entry_stop_pct": 0.513,
-      "nifty_at_entry": 25776.900390625,
-      "mfe_price": 535.0,
-      "mae_price": 529.9000244140625
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "AXISBANK.NS": {
-      "close": 1456.0999755859375,
-      "high": 1457.9000244140625,
-      "low": 1456.0999755859375,
-      "as_of": "2026-12-04T12:31:28.984274+05:30"
+      "close": 1457.699951171875,
+      "high": 1457.699951171875,
+      "low": 1457.699951171875,
+      "as_of": "2026-12-04T12:45:51.038153+05:30"
     },
     "KOTAKBANK.NS": {
-      "close": 529.9500122070312,
-      "high": 530.2000122070312,
-      "low": 529.9000244140625,
-      "as_of": "2026-12-04T12:31:28.984274+05:30"
+      "close": 529.1500244140625,
+      "high": 529.5999755859375,
+      "low": 528.9500122070312,
+      "as_of": "2026-12-04T12:45:51.038153+05:30"
     }
   },
   "trade_history": [
@@ -4614,6 +4574,27 @@
       "entry_rvol": 3.63,
       "entry_turnover_cr": 11.82,
       "entry_stop_pct": 0.613
+    },
+    {
+      "ticker": "KOTAKBANK.NS",
+      "direction": "LONG",
+      "entry_price": 532.0,
+      "exit_price": 529.27,
+      "qty": 644,
+      "pnl": -2131.06,
+      "R_multiple": -1.21,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 372.94,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-04 10:45:59 IST",
+      "exit_time": "2026-12-04 12:45:51 IST",
+      "entry_rsi": 83.9,
+      "entry_deviation_pct": 1.239,
+      "entry_atr_pct": 0.513,
+      "entry_rvol": 2.94,
+      "entry_turnover_cr": 20.77,
+      "entry_stop_pct": 0.513
     }
   ],
   "daily_entry_count": {
@@ -4660,7 +4641,7 @@
     "2026-12-03": 5,
     "2026-12-04": 9
   },
-  "total_pnl": -42530.808644839184,
+  "total_pnl": -44661.87052029848,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
