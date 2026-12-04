@@ -4,14 +4,7 @@
   "equity_peak": 1009622.2267159987,
   "positions": {},
   "pending_orders": {},
-  "last_known_price": {
-    "AXISBANK.NS": {
-      "close": 1445.5,
-      "high": 1446.0,
-      "low": 1445.300048828125,
-      "as_of": "2026-12-04T15:01:11.453415+05:30"
-    }
-  },
+  "last_known_price": {},
   "trade_history": [
     {
       "ticker": "SUNTV.NS",
