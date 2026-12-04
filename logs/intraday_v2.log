@@ -17919,3 +17919,20 @@
 2026-12-04 12:46:31 | INFO    | __main__ | strategy: MOM-v3
 2026-12-04 12:46:31 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-12-04 12:46:31 | INFO    | __main__ | equity Rs956,130 | open 1 | pending 0 | closed 216 | WR 56.9% | PF 0.79 | friction Rs72,300
+2026-12-04 13:01:08 | INFO    | __main__ | ================================================================
+2026-12-04 13:01:08 | INFO    | __main__ | Scan | 2026-12-04 13:01 IST
+2026-12-04 13:01:36 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-04 13:01:37 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-04 13:01:37 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-04 13:02:01 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-04 13:02:01 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-04 13:02:01 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,911 risk per trade)
+2026-12-04 13:02:01 | INFO    | __main__ |   base 0.40%
+2026-12-04 13:02:01 | INFO    | __main__ |   performance x0.6: n=216, observed expectancy shrunk to -0.046R vs prior +0.125R -> trimming (0.60x)
+2026-12-04 13:02:01 | INFO    | __main__ |   drawdown    x0.5: drawdown 5.4% - sizing at 0.50x
+2026-12-04 13:02:01 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-04 13:02:01 | INFO    | __main__ | strategy: MOM-v3
+2026-12-04 13:02:01 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-04 13:02:01 | INFO    | engine.paper_trader_v2 | ORDER REJECTED RBLBANK.NS: at max entries per day (5)
+2026-12-04 13:02:01 | INFO    | __main__ | equity Rs955,410 | open 1 | pending 0 | closed 216 | WR 56.9% | PF 0.79 | friction Rs72,300
