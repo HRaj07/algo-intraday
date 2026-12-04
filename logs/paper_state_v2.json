@@ -1,5 +1,5 @@
 {
-  "cash": 575886.4164196866,
+  "cash": 635561.0668456539,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 1.19,
       "margin": 53812.905212402344,
       "entry_cost": 68.64301604993715,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -40,7 +40,7 @@
       "entry_turnover_cr": 4.51,
       "entry_stop_pct": 0.712,
       "nifty_at_entry": 25776.900390625,
-      "mfe_price": 166.80999755859375,
+      "mfe_price": 167.6999969482422,
       "mae_price": 166.80999755859375
     },
     "AXISBANK.NS": {
@@ -67,7 +67,7 @@
       "atr": 7.99,
       "margin": 69811.201171875,
       "entry_cost": 82.03406971689452,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -80,7 +80,7 @@
       "entry_turnover_cr": 20.08,
       "entry_stop_pct": 0.549,
       "nifty_at_entry": 25776.900390625,
-      "mfe_price": 1454.4000244140625,
+      "mfe_price": 1459.199951171875,
       "mae_price": 1454.4000244140625
     },
     "INDIANB.NS": {
@@ -107,7 +107,7 @@
       "atr": 5.04,
       "margin": 70357.0,
       "entry_cost": 82.49091971,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -120,7 +120,7 @@
       "entry_turnover_cr": 2.99,
       "entry_stop_pct": 0.545,
       "nifty_at_entry": 25776.900390625,
-      "mfe_price": 925.75,
+      "mfe_price": 930.6500244140625,
       "mae_price": 925.75
     },
     "PNB.NS": {
@@ -147,7 +147,7 @@
       "atr": 0.92,
       "margin": 62630.871273803714,
       "entry_cost": 76.02391818231192,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -160,48 +160,8 @@
       "entry_turnover_cr": 11.82,
       "entry_stop_pct": 0.613,
       "nifty_at_entry": 25776.900390625,
-      "mfe_price": 150.0500030517578,
+      "mfe_price": 150.63999938964844,
       "mae_price": 150.0500030517578
-    },
-    "BANKBARODA.NS": {
-      "ticker": "BANKBARODA.NS",
-      "direction": "LONG",
-      "entry_price": 282.20001220703125,
-      "qty": 1043,
-      "qty_open": 1043,
-      "stop_loss": 280.36,
-      "initial_stop": 280.36,
-      "t1": 283.29,
-      "t2": 285.27,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 1.84,
-      "atr": 1.84,
-      "margin": 58866.92254638672,
-      "entry_cost": 72.87338017900208,
-      "bars_held": 0,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-04 10:45:59 IST",
-      "predicted_rr": null,
-      "entry_rsi": 73.8,
-      "entry_deviation_pct": 1.263,
-      "entry_atr_pct": 0.652,
-      "entry_rvol": 3.32,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 9.25,
-      "entry_stop_pct": 0.652,
-      "nifty_at_entry": 25776.900390625,
-      "mfe_price": 282.20001220703125,
-      "mae_price": 282.20001220703125
     },
     "KOTAKBANK.NS": {
       "ticker": "KOTAKBANK.NS",
@@ -227,7 +187,7 @@
       "atr": 2.73,
       "margin": 68521.6,
       "entry_cost": 80.954634848,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -240,17 +200,47 @@
       "entry_turnover_cr": 20.77,
       "entry_stop_pct": 0.513,
       "nifty_at_entry": 25776.900390625,
-      "mfe_price": 532.0,
+      "mfe_price": 532.6500244140625,
       "mae_price": 532.0
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "AXISBANK.NS": {
-      "close": 1455.0,
-      "high": 1456.5,
-      "low": 1454.199951171875,
-      "as_of": "2026-12-04T10:45:59.583381+05:30"
+      "close": 1459.199951171875,
+      "high": 1459.199951171875,
+      "low": 1456.699951171875,
+      "as_of": "2026-12-04T11:01:11.774197+05:30"
+    },
+    "BANKBARODA.NS": {
+      "close": 283.29998779296875,
+      "high": 283.3999938964844,
+      "low": 283.0,
+      "as_of": "2026-12-04T11:01:11.774197+05:30"
+    },
+    "KOTAKBANK.NS": {
+      "close": 532.4000244140625,
+      "high": 532.6500244140625,
+      "low": 532.0499877929688,
+      "as_of": "2026-12-04T11:01:11.774197+05:30"
+    },
+    "BANKINDIA.NS": {
+      "close": 167.67999267578125,
+      "high": 167.6999969482422,
+      "low": 167.4199981689453,
+      "as_of": "2026-12-04T11:01:11.774197+05:30"
+    },
+    "INDIANB.NS": {
+      "close": 929.5499877929688,
+      "high": 930.6500244140625,
+      "low": 928.0999755859375,
+      "as_of": "2026-12-04T11:01:11.774197+05:30"
+    },
+    "PNB.NS": {
+      "close": 150.3000030517578,
+      "high": 150.63999938964844,
+      "low": 150.27999877929688,
+      "as_of": "2026-12-04T11:01:11.774197+05:30"
     }
   },
   "trade_history": [
@@ -4684,6 +4674,27 @@
       "entry_rvol": 15.02,
       "entry_turnover_cr": 17.3,
       "entry_stop_pct": 0.501
+    },
+    {
+      "ticker": "BANKBARODA.NS",
+      "direction": "LONG",
+      "entry_price": 282.20001220703125,
+      "exit_price": 283.29,
+      "qty": 1043,
+      "pnl": 807.73,
+      "R_multiple": 0.42,
+      "reason": "t1_vwap",
+      "partial": true,
+      "friction": 329.13,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-04 10:45:59 IST",
+      "exit_time": "2026-12-04 11:01:11 IST",
+      "entry_rsi": 73.8,
+      "entry_deviation_pct": 1.263,
+      "entry_atr_pct": 0.652,
+      "entry_rvol": 3.32,
+      "entry_turnover_cr": 9.25,
+      "entry_stop_pct": 0.652
     }
   ],
   "daily_entry_count": {
@@ -4730,7 +4741,7 @@
     "2026-12-03": 5,
     "2026-12-04": 9
   },
-  "total_pnl": -40113.08337584669,
+  "total_pnl": -39305.355496266086,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
