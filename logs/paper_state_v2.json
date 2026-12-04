@@ -27,7 +27,7 @@
       "atr": 7.99,
       "margin": 69811.201171875,
       "entry_cost": 82.03406971689452,
-      "bars_held": 14,
+      "bars_held": 15,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-04 10:45:59 IST",
@@ -41,16 +41,16 @@
       "entry_stop_pct": 0.549,
       "nifty_at_entry": 25776.900390625,
       "mfe_price": 1460.0,
-      "mae_price": 1450.0999755859375
+      "mae_price": 1447.199951171875
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "AXISBANK.NS": {
-      "close": 1456.4000244140625,
-      "high": 1456.4000244140625,
-      "low": 1456.4000244140625,
-      "as_of": "2026-12-04T14:15:50.266567+05:30"
+      "close": 1447.5,
+      "high": 1448.0,
+      "low": 1447.199951171875,
+      "as_of": "2026-12-04T14:31:25.212164+05:30"
     }
   },
   "trade_history": [
