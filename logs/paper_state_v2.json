@@ -1,56 +1,15 @@
 {
-  "cash": 885526.9283078276,
+  "cash": 953043.9488018459,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
-  "positions": {
-    "AXISBANK.NS": {
-      "ticker": "AXISBANK.NS",
-      "direction": "LONG",
-      "entry_price": 1454.4000244140625,
-      "qty": 240,
-      "qty_open": 240,
-      "stop_loss": 1446.42,
-      "initial_stop": 1446.42,
-      "t1": 1463.43,
-      "t2": 1470.68,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 7.98,
-      "atr": 7.99,
-      "margin": 69811.201171875,
-      "entry_cost": 82.03406971689452,
-      "bars_held": 16,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-04 10:45:59 IST",
-      "predicted_rr": null,
-      "entry_rsi": 84.6,
-      "entry_deviation_pct": 1.468,
-      "entry_atr_pct": 0.549,
-      "entry_rvol": 5.96,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 20.08,
-      "entry_stop_pct": 0.549,
-      "nifty_at_entry": 25776.900390625,
-      "mfe_price": 1460.0,
-      "mae_price": 1447.199951171875
-    }
-  },
+  "positions": {},
   "pending_orders": {},
   "last_known_price": {
     "AXISBANK.NS": {
-      "close": 1448.5,
-      "high": 1449.0,
-      "low": 1448.5,
-      "as_of": "2026-12-04T14:45:59.861778+05:30"
+      "close": 1445.5,
+      "high": 1446.0,
+      "low": 1445.300048828125,
+      "as_of": "2026-12-04T15:01:11.453415+05:30"
     }
   },
   "trade_history": [
@@ -4589,6 +4548,27 @@
       "entry_rvol": 2.94,
       "entry_turnover_cr": 20.77,
       "entry_stop_pct": 0.513
+    },
+    {
+      "ticker": "AXISBANK.NS",
+      "direction": "LONG",
+      "entry_price": 1454.4000244140625,
+      "exit_price": 1446.42,
+      "qty": 240,
+      "pnl": -2294.18,
+      "R_multiple": -1.2,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 378.97,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-04 10:45:59 IST",
+      "exit_time": "2026-12-04 15:01:11 IST",
+      "entry_rsi": 84.6,
+      "entry_deviation_pct": 1.468,
+      "entry_atr_pct": 0.549,
+      "entry_rvol": 5.96,
+      "entry_turnover_cr": 20.08,
+      "entry_stop_pct": 0.549
     }
   ],
   "daily_entry_count": {
@@ -4635,7 +4615,7 @@
     "2026-12-03": 5,
     "2026-12-04": 9
   },
-  "total_pnl": -44661.87052029848,
+  "total_pnl": -46956.05119815515,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
