@@ -17688,3 +17688,25 @@
 2026-12-04 10:01:46 | INFO    | __main__ | strategy: MOM-v3
 2026-12-04 10:01:46 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
 2026-12-04 10:01:46 | INFO    | __main__ | equity Rs960,398 | open 0 | pending 0 | closed 208 | WR 57.2% | PF 0.81 | friction Rs69,555
+2026-12-04 10:15:56 | INFO    | __main__ | ================================================================
+2026-12-04 10:15:56 | INFO    | __main__ | Scan | 2026-12-04 10:15 IST
+2026-12-04 10:16:13 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-04 10:16:15 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-04 10:16:15 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-04 10:16:30 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-04 10:16:30 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-04 10:16:30 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,921 risk per trade)
+2026-12-04 10:16:30 | INFO    | __main__ |   base 0.40%
+2026-12-04 10:16:30 | INFO    | __main__ |   performance x0.6: n=208, observed expectancy shrunk to -0.037R vs prior +0.125R -> trimming (0.60x)
+2026-12-04 10:16:30 | INFO    | __main__ |   drawdown    x0.521: drawdown 4.9% - sizing at 0.52x
+2026-12-04 10:16:30 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-04 10:16:30 | INFO    | __main__ | strategy: MOM-v3
+2026-12-04 10:16:30 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | ORDER AXISBANK.NS market buy at next open (ref Rs1442.4, SL 0.501%, RSI 80.5, rvol 15.02)
+2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | ORDER LICHSGFIN.NS market buy at next open (ref Rs616.2, SL 0.791%, RSI 75.3, rvol 13.04)
+2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | ORDER BANKINDIA.NS market buy at next open (ref Rs164.96, SL 0.673%, RSI 70.8, rvol 8.21)
+2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | FILLED AXISBANK.NS @ Rs1447.199951171875 | qty=264 notional=Rs382,061 friction=Rs412
+2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | FILLED LICHSGFIN.NS @ Rs616.7000122070312 | qty=393 notional=Rs242,363 friction=Rs279
+2026-12-04 10:16:30 | INFO    | engine.paper_trader_v2 | FILLED BANKINDIA.NS @ Rs165.13999938964844 | qty=1730 notional=Rs285,692 friction=Rs320
+2026-12-04 10:16:31 | INFO    | __main__ | equity Rs960,398 | open 3 | pending 0 | closed 208 | WR 57.2% | PF 0.81 | friction Rs69,555
