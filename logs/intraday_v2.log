@@ -17867,3 +17867,21 @@
 2026-12-04 12:01:46 | INFO    | engine.paper_trader_v2 | ORDER REJECTED BANKINDIA.NS: max 2 entries per day for BANKINDIA.NS
 2026-12-04 12:01:46 | INFO    | engine.paper_trader_v2 | ORDER REJECTED BANKBARODA.NS: at max concurrent positions (3)
 2026-12-04 12:01:46 | INFO    | __main__ | equity Rs959,513 | open 4 | pending 0 | closed 213 | WR 57.7% | PF 0.82 | friction Rs71,201
+2026-12-04 12:15:56 | INFO    | __main__ | ================================================================
+2026-12-04 12:15:56 | INFO    | __main__ | Scan | 2026-12-04 12:15 IST
+2026-12-04 12:16:12 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-04 12:16:14 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-04 12:16:14 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-04 12:16:29 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-04 12:16:29 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-04 12:16:29 | INFO    | engine.paper_trader_v2 | EXIT INDIANB.NS 380@Rs920.7 | P&L Rs-2,301 (-1.20R) | friction Rs382 | stop_loss
+2026-12-04 12:16:29 | INFO    | engine.paper_trader_v2 | EXIT PNB.NS 2087@Rs149.13 | P&L Rs-2,265 (-1.18R) | friction Rs345 | stop_loss
+2026-12-04 12:16:30 | INFO    | __main__ | SIZING: 0.200% of equity (Rs1,915 risk per trade)
+2026-12-04 12:16:30 | INFO    | __main__ |   base 0.40%
+2026-12-04 12:16:30 | INFO    | __main__ |   performance x0.6: n=215, observed expectancy shrunk to -0.042R vs prior +0.125R -> trimming (0.60x)
+2026-12-04 12:16:30 | INFO    | __main__ |   drawdown    x0.5: drawdown 5.1% - sizing at 0.50x
+2026-12-04 12:16:30 | INFO    | __main__ |   clamped to the [0.20%, 0.60%] band
+2026-12-04 12:16:30 | INFO    | __main__ | strategy: MOM-v3
+2026-12-04 12:16:30 | INFO    | __main__ | walk-forward overrides in force: {'min_dev_above_vwap': 0.008, 'min_rsi': 70, 'min_rvol': 2.0}
+2026-12-04 12:16:30 | INFO    | __main__ | equity Rs957,730 | open 2 | pending 0 | closed 215 | WR 57.2% | PF 0.8 | friction Rs71,927
