@@ -5,32 +5,33 @@ caps: 3 concurrent, 5/day, 1/sector, risk 0.40% of Rs1,000,000
   ACCOUNT RESULT — the candidate rule run as a book
 ============================================================================
   trading days          60
-  trades                155  (2.6/day)
-  win rate              45.8%
-  profit factor         1.13
-  net P&L               Rs37,405   (+3.74%)
-  friction paid         Rs76,370
-  gross before costs    Rs113,776
-  avg trade             Rs+241   (+0.064R)
-  t-stat                +0.60   (>2 is the go-live bar)
-  max drawdown          Rs51,165  (5.12%)
-  median notional       Rs334,833
+  trades                157  (2.6/day)
+  win rate              44.6%
+  profit factor         1.07
+  net P&L               Rs21,159   (+2.12%)
+  friction paid         Rs77,753
+  gross before costs    Rs98,912
+  avg trade             Rs+135   (+0.038R)
+  t-stat                +0.33   (>2 is the go-live bar)
+  max drawdown          Rs54,504  (5.45%)
+  median notional       Rs335,816
 
   by exit:
-    square_off     100 trades  Rs   289,404  avg Rs  +2,894
-    stop            55 trades  Rs  -251,999  avg Rs  -4,582
+    square_off      98 trades  Rs   292,090  avg Rs  +2,981
+    stop            59 trades  Rs  -270,931  avg Rs  -4,592
 
   by month:
-    2026-09     43 trades  Rs    19,543  (+1.95%)  avg +0.115R
-    2026-10     48 trades  Rs    -7,168  (-0.72%)  avg -0.034R
-    2026-11     64 trades  Rs    25,030  (+2.50%)  avg +0.104R
+    2026-09     35 trades  Rs    19,944  (+1.99%)  avg +0.144R
+    2026-10     48 trades  Rs    -7,102  (-0.71%)  avg -0.034R
+    2026-11     66 trades  Rs    17,040  (+1.70%)  avg +0.071R
+    2026-12      8 trades  Rs    -8,722  (-0.87%)  avg -0.265R
 
   concentration — how much of the P&L is the best few trades:
-    top 1   trades = Rs   17,166 of Rs37,405 total
-    top 3   trades = Rs   46,665 of Rs37,405 total
-    top 5   trades = Rs   70,387 of Rs37,405 total
-    top 10  trades = Rs  123,517 of Rs37,405 total
-    without the top 5: Rs-32,982 (-3.30%)
+    top 1   trades = Rs   17,117 of Rs21,159 total
+    top 3   trades = Rs   46,617 of Rs21,159 total
+    top 5   trades = Rs   70,436 of Rs21,159 total
+    top 10  trades = Rs  125,227 of Rs21,159 total
+    without the top 5: Rs-49,277 (-4.93%)
 
 ============================================================================
   HOW TO READ THIS

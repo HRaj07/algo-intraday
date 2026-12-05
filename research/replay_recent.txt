@@ -5,23 +5,23 @@ replaying 210 names over 60 trading days
 strategy under replay: MOM-v3
 
 ========================================================================
-  REPLAY RESULT — 60 trading days, 590 scans
+  REPLAY RESULT — 60 trading days, 325 scans
 ========================================================================
-  signals generated   244
-  trades closed       94
-  win rate            46.8%
-  profit factor       0.56
-  net P&L             Rs-53,556   (-5.36% on Rs1,000,000)
-  friction paid       Rs32,905
-  gross before costs  Rs-20,651
-  avg R               -0.265
-  t-stat              -2.65   (>2 is the go-live bar)
-  max drawdown        Rs-60,972  (6.10%)
+  signals generated   146
+  trades closed       51
+  win rate            37.3%
+  profit factor       0.31
+  net P&L             Rs-58,385   (-5.84% on Rs1,000,000)
+  friction paid       Rs17,730
+  gross before costs  Rs-40,655
+  avg R               -0.421
+  t-stat              -3.79   (>2 is the go-live bar)
+  max drawdown        Rs-60,570  (6.06%)
   exits:
-    t1_vwap               43 trades  Rs   66,779
-    square_off             2 trades  Rs     -273
-    vwap_reclaim           3 trades  Rs   -4,453
-    stop_loss             46 trades  Rs -115,608
+    t1_vwap               19 trades  Rs   26,585
+    square_off             1 trades  Rs   -2,369
+    vwap_reclaim           4 trades  Rs   -7,627
+    stop_loss             27 trades  Rs  -74,975
 
   >> Negative before costs. The signal itself is not working.
 

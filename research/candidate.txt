@@ -1,57 +1,57 @@
-188,636 bars, 60 days, cost 0.0955% round trip
+188,550 bars, 60 days, cost 0.0955% round trip
   'net' is after cost. 3/3 = cleared cost in July, August AND September.
 
 ========================================================================================================
   1. THE THREE MONTH-ROBUST CUTS, SEPARATELY AND TOGETHER
 ========================================================================================================
                                           n     gross       net    win%       t      Jul     Aug     Sep
-  unselected momentum                 6,991   +0.138%   +0.042%   52.4%   +7.97    --     +0.825  -0.092
-  RSI >= 75                           2,649   +0.152%   +0.056%   54.1%   +4.91    --     +0.747  +0.042
-  rvol >= 4                           1,660   +0.062%   -0.033%   51.0%   +1.31    --      --     +0.025
-  dev >= 1.2%                         2,445   +0.119%   +0.023%   52.7%   +3.61    --     +1.118  +0.028
+  unselected momentum                 7,175   +0.136%   +0.041%   52.6%   +8.00    --      --     -0.095
+  RSI >= 75                           2,747   +0.116%   +0.020%   53.3%   +3.89    --      --     -0.017
+  rvol >= 4                           1,715   +0.035%   -0.061%   50.4%   +0.74    --      --     -0.066
+  dev >= 1.2%                         2,499   +0.099%   +0.004%   52.8%   +3.09    --      --     -0.002
 
-  RSI>=75 AND rvol>=4                 1,044   +0.028%   -0.068%   51.7%   +0.46    --      --     +0.059
-  RSI>=75 AND dev>=1.2%               1,274   +0.126%   +0.031%   53.7%   +2.53    --      --     +0.148
-  all three                             628   -0.033%   -0.129%   51.9%   -0.39    --      --     +0.127
+  RSI>=75 AND rvol>=4                 1,079   -0.015%   -0.110%   51.0%   -0.25    --      --     -0.026
+  RSI>=75 AND dev>=1.2%               1,312   +0.078%   -0.018%   53.0%   +1.62    --      --     +0.074
+  all three                             653   -0.057%   -0.152%   52.1%   -0.69    --      --     +0.088
 
 ========================================================================================================
   2. THE SAME CUTS WITH A REAL STOP (and the trade held to the close)
 ========================================================================================================
                                           n     gross       net    win%       t      Jul     Aug     Sep
-  RSI>=75, 0.6% stop                  2,649   +0.152%   +0.057%   38.8%   +7.04    --     +0.408  +0.027
-  RSI>=75, 0.8% stop                  2,649   +0.196%   +0.101%   45.6%   +7.88    --     +0.374  +0.143
-  RSI>=75, 1.2% stop                  2,649   +0.192%   +0.096%   51.4%   +7.20    --     +0.473  +0.126
-  RSI>=75, 1.6% stop                  2,649   +0.182%   +0.087%   53.0%   +6.57    --     +0.671  +0.117
+  RSI>=75, 0.6% stop                  2,747   +0.125%   +0.030%   38.1%   +6.09    --      --     -0.026
+  RSI>=75, 0.8% stop                  2,747   +0.169%   +0.074%   44.8%   +7.11    --      --     +0.088
+  RSI>=75, 1.2% stop                  2,747   +0.160%   +0.064%   50.6%   +6.28    --      --     +0.052
+  RSI>=75, 1.6% stop                  2,747   +0.147%   +0.052%   52.3%   +5.56    --      --     +0.042
 
-  RSI>=75 AND rvol>=4, 0.6% stop      1,044   +0.132%   +0.037%   35.0%   +3.57    --      --     +0.041
-  RSI>=75 AND rvol>=4, 0.8% stop      1,044   +0.183%   +0.088%   41.3%   +4.00    --      --     +0.239
-  RSI>=75 AND rvol>=4, 1.2% stop      1,044   +0.153%   +0.058%   47.6%   +3.13    --      --     +0.216
-  RSI>=75 AND rvol>=4, 1.6% stop      1,044   +0.124%   +0.028%   50.1%   +2.40    --      --     +0.179
+  RSI>=75 AND rvol>=4, 0.6% stop      1,079   +0.117%   +0.022%   34.7%   +3.33    --      --     -0.005
+  RSI>=75 AND rvol>=4, 0.8% stop      1,079   +0.156%   +0.061%   40.5%   +3.57    --      --     +0.184
+  RSI>=75 AND rvol>=4, 1.2% stop      1,079   +0.120%   +0.024%   46.7%   +2.54    --      --     +0.139
+  RSI>=75 AND rvol>=4, 1.6% stop      1,079   +0.088%   -0.008%   49.3%   +1.77    --      --     +0.107
 
 ========================================================================================================
   3. IS IT TRADEABLE? — signals per day, and what the book can hold
 ========================================================================================================
-  unselected momentum         116.5/day     83.4/day pass the turnover floor   (60 of 60 days had one)
-  RSI >= 75                    44.1/day     31.6/day pass the turnover floor   (58 of 60 days had one)
-  RSI>=75 AND rvol>=4          17.4/day     10.4/day pass the turnover floor   (55 of 60 days had one)
-  all three                    10.5/day      6.1/day pass the turnover floor   (52 of 60 days had one)
+  unselected momentum         119.6/day     86.6/day pass the turnover floor   (60 of 60 days had one)
+  RSI >= 75                    45.8/day     33.0/day pass the turnover floor   (58 of 60 days had one)
+  RSI>=75 AND rvol>=4          18.0/day     10.7/day pass the turnover floor   (55 of 60 days had one)
+  all three                    10.9/day      6.4/day pass the turnover floor   (53 of 60 days had one)
 
   the book holds 3 positions, 5 entries/day
 
 ========================================================================================================
   4. IS IT A FEW NAMES? (RSI>=75 AND rvol>=4)
 ========================================================================================================
-  34 names with >=10 signals, 17 of them beat cost (50%)
-  median name  +0.083% gross
+  33 names with >=10 signals, 14 of them beat cost (42%)
+  median name  -0.087% gross
                                           n     gross       net    win%       t      Jul     Aug     Sep
-  excluding the best 5 names            972   -0.111%   -0.207%   48.6%   -1.81    --      --     -0.014
+  excluding the best 5 names          1,007   -0.152%   -0.248%   47.9%   -2.55    --      --     -0.113
 
 ========================================================================================================
   5. WHAT A TRADE ACTUALLY LOOKS LIKE
 ========================================================================================================
-  median adverse excursion   -0.833%
-  median favourable          +1.040%
-  median ATR                 0.652%
+  median adverse excursion   -0.852%
+  median favourable          +1.022%
+  median ATR                 0.665%
   median bar entered         #8 of ~25
   at a 0.8% stop: Rs500,000 notional, Rs525 friction = 13% of the Rs4,000 risked
   at a 1.2% stop: Rs333,333 notional, Rs365 friction = 9% of the Rs4,000 risked
