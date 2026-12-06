@@ -1,10 +1,10 @@
 {
   "params": {
-    "min_rsi": 70,
     "min_dev_above_vwap": 0.008,
-    "min_rvol": 2.0,
+    "min_rsi": 80,
+    "min_rvol": 6.0,
     "stop_pct_floor": 0.006
   },
-  "decided_at": "2026-11-29 15:23:23.508833+05:30",
-  "why": "no robust candidate"
+  "decided_at": "2026-12-06 15:26:51.628225+05:30",
+  "why": "cleared cost on unseen data and beat the incumbent"
 }
