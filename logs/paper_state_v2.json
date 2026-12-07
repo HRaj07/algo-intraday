@@ -1,5 +1,5 @@
 {
-  "cash": 906095.0555622842,
+  "cash": 853424.6947956827,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
@@ -27,7 +27,7 @@
       "atr": 34.89,
       "margin": 44807.037890625004,
       "entry_cost": 61.10483492558984,
-      "bars_held": 4,
+      "bars_held": 5,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-07 12:15:53 IST",
@@ -42,15 +42,55 @@
       "nifty_at_entry": 25719.0,
       "mfe_price": 4148.7998046875,
       "mae_price": 4120.0
+    },
+    "SYRMA.NS": {
+      "ticker": "SYRMA.NS",
+      "direction": "LONG",
+      "entry_price": 1677.4000244140625,
+      "qty": 157,
+      "qty_open": 157,
+      "stop_loss": 1665.37,
+      "initial_stop": 1665.37,
+      "t1": 1686.56,
+      "t2": 1700.54,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 12.03,
+      "atr": 12.02,
+      "margin": 52670.36076660157,
+      "entry_cost": 67.68667207246851,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-07 13:31:21 IST",
+      "predicted_rr": null,
+      "entry_rsi": 80.6,
+      "entry_deviation_pct": 2.174,
+      "entry_atr_pct": 0.717,
+      "entry_rvol": 16.37,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 3.67,
+      "entry_stop_pct": 0.717,
+      "nifty_at_entry": 25748.599609375,
+      "mfe_price": 1677.4000244140625,
+      "mae_price": 1677.4000244140625
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "TATAELXSI.NS": {
-      "close": 4127.7001953125,
+      "close": 4124.89990234375,
       "high": 4127.7001953125,
-      "low": 4122.10009765625,
-      "as_of": "2026-12-07T13:15:57.127740+05:30"
+      "low": 4122.89990234375,
+      "as_of": "2026-12-07T13:31:21.449349+05:30"
     }
   },
   "trade_history": [
@@ -4676,7 +4716,7 @@
     "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 9,
-    "2026-12-07": 2
+    "2026-12-07": 3
   },
   "total_pnl": -49097.90654709187,
   "last_sizing_decision": {
@@ -4684,7 +4724,7 @@
     "performance_scalar": 0.6,
     "performance_reason": "n=218, observed expectancy shrunk to -0.054R vs prior +0.125R -> trimming (0.60x)",
     "drawdown_scalar": 0.5,
-    "drawdown_reason": "drawdown 5.8% - sizing at 0.50x",
+    "drawdown_reason": "drawdown 5.9% - sizing at 0.50x",
     "raw_pct": 0.0012,
     "final_pct": 0.002,
     "clamped": true
