@@ -1,8 +1,49 @@
 {
-  "cash": 953043.9488018459,
+  "cash": 909304.1098370021,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
-  "positions": {},
+  "positions": {
+    "TATAELXSI.NS": {
+      "ticker": "TATAELXSI.NS",
+      "direction": "LONG",
+      "entry_price": 4126.39990234375,
+      "qty": 53,
+      "qty_open": 53,
+      "stop_loss": 4090.79,
+      "initial_stop": 4090.79,
+      "t1": 4150.76,
+      "t2": 4197.21,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 35.61,
+      "atr": 35.61,
+      "margin": 43739.83896484375,
+      "entry_cost": 60.21155740874316,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-07 10:15:49 IST",
+      "predicted_rr": null,
+      "entry_rsi": 89.2,
+      "entry_deviation_pct": 1.891,
+      "entry_atr_pct": 0.863,
+      "entry_rvol": 68.87,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 2.26,
+      "entry_stop_pct": 0.863,
+      "nifty_at_entry": 25705.349609375,
+      "mfe_price": 4126.39990234375,
+      "mae_price": 4126.39990234375
+    }
+  },
   "pending_orders": {},
   "last_known_price": {},
   "trade_history": [
@@ -4606,16 +4647,17 @@
     "2026-12-01": 3,
     "2026-12-02": 5,
     "2026-12-03": 5,
-    "2026-12-04": 9
+    "2026-12-04": 9,
+    "2026-12-07": 1
   },
   "total_pnl": -46956.05119815515,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
-    "performance_reason": "n=211, observed expectancy shrunk to -0.037R vs prior +0.125R -> trimming (0.60x)",
-    "drawdown_scalar": 0.515,
-    "drawdown_reason": "drawdown 4.9% - sizing at 0.51x",
-    "raw_pct": 0.00124,
+    "performance_reason": "n=217, observed expectancy shrunk to -0.050R vs prior +0.125R -> trimming (0.60x)",
+    "drawdown_scalar": 0.5,
+    "drawdown_reason": "drawdown 5.6% - sizing at 0.50x",
+    "raw_pct": 0.0012,
     "final_pct": 0.002,
     "clamped": true
   },
@@ -4721,6 +4763,12 @@
       "pf": 0.831,
       "n": 30,
       "trade_count": 211
+    },
+    {
+      "date": "2026-12-07",
+      "pf": 0.672,
+      "n": 30,
+      "trade_count": 217
     }
   ]
 }
