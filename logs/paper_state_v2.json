@@ -27,7 +27,7 @@
       "atr": 34.89,
       "margin": 44807.037890625004,
       "entry_cost": 61.10483492558984,
-      "bars_held": 3,
+      "bars_held": 4,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-07 12:15:53 IST",
@@ -47,10 +47,10 @@
   "pending_orders": {},
   "last_known_price": {
     "TATAELXSI.NS": {
-      "close": 4121.0,
-      "high": 4122.0,
-      "low": 4120.0,
-      "as_of": "2026-12-07T13:01:08.227657+05:30"
+      "close": 4127.7001953125,
+      "high": 4127.7001953125,
+      "low": 4122.10009765625,
+      "as_of": "2026-12-07T13:15:57.127740+05:30"
     }
   },
   "trade_history": [
