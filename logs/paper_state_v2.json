@@ -1,51 +1,17 @@
 {
-  "cash": 909304.1098370021,
+  "cash": 950902.0934529091,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
-  "positions": {
+  "positions": {},
+  "pending_orders": {},
+  "last_known_price": {
     "TATAELXSI.NS": {
-      "ticker": "TATAELXSI.NS",
-      "direction": "LONG",
-      "entry_price": 4126.39990234375,
-      "qty": 53,
-      "qty_open": 53,
-      "stop_loss": 4090.79,
-      "initial_stop": 4090.79,
-      "t1": 4150.76,
-      "t2": 4197.21,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 35.61,
-      "atr": 35.61,
-      "margin": 43739.83896484375,
-      "entry_cost": 60.21155740874316,
-      "bars_held": 0,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-07 10:15:49 IST",
-      "predicted_rr": null,
-      "entry_rsi": 89.2,
-      "entry_deviation_pct": 1.891,
-      "entry_atr_pct": 0.863,
-      "entry_rvol": 68.87,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 2.26,
-      "entry_stop_pct": 0.863,
-      "nifty_at_entry": 25705.349609375,
-      "mfe_price": 4126.39990234375,
-      "mae_price": 4126.39990234375
+      "close": 4086.199951171875,
+      "high": 4095.89990234375,
+      "low": 4084.0,
+      "as_of": "2026-12-07T10:31:26.949441+05:30"
     }
   },
-  "pending_orders": {},
-  "last_known_price": {},
   "trade_history": [
     {
       "ticker": "SUNTV.NS",
@@ -4603,6 +4569,27 @@
       "entry_rvol": 5.96,
       "entry_turnover_cr": 20.08,
       "entry_stop_pct": 0.549
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "direction": "LONG",
+      "entry_price": 4126.39990234375,
+      "exit_price": 4090.79,
+      "qty": 53,
+      "pnl": -2141.86,
+      "R_multiple": -1.13,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 254.53,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-07 10:15:49 IST",
+      "exit_time": "2026-12-07 10:31:26 IST",
+      "entry_rsi": 89.2,
+      "entry_deviation_pct": 1.891,
+      "entry_atr_pct": 0.863,
+      "entry_rvol": 68.87,
+      "entry_turnover_cr": 2.26,
+      "entry_stop_pct": 0.863
     }
   ],
   "daily_entry_count": {
@@ -4650,7 +4637,7 @@
     "2026-12-04": 9,
     "2026-12-07": 1
   },
-  "total_pnl": -46956.05119815515,
+  "total_pnl": -49097.90654709187,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
