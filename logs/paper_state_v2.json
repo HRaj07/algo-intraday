@@ -1,8 +1,49 @@
 {
-  "cash": 950902.0934529091,
+  "cash": 906095.0555622842,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
-  "positions": {},
+  "positions": {
+    "TATAELXSI.NS": {
+      "ticker": "TATAELXSI.NS",
+      "direction": "LONG",
+      "entry_price": 4148.7998046875,
+      "qty": 54,
+      "qty_open": 54,
+      "stop_loss": 4113.91,
+      "initial_stop": 4113.91,
+      "t1": 4175.0,
+      "t2": 4219.87,
+      "t1_fraction": 1.0,
+      "exit_cfg": {
+        "hold_to_square_off": true,
+        "use_target": true,
+        "use_breakeven_trail": false,
+        "use_time_stop": false,
+        "thesis_exits": true
+      },
+      "t1_done": false,
+      "trailed": false,
+      "risk_per_share": 34.89,
+      "atr": 34.89,
+      "margin": 44807.037890625004,
+      "entry_cost": 61.10483492558984,
+      "bars_held": 0,
+      "realised_pnl": 0.0,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-07 12:15:53 IST",
+      "predicted_rr": null,
+      "entry_rsi": 80.5,
+      "entry_deviation_pct": 1.833,
+      "entry_atr_pct": 0.841,
+      "entry_rvol": 14.62,
+      "entry_gap_pct": null,
+      "entry_turnover_cr": 3.33,
+      "entry_stop_pct": 0.841,
+      "nifty_at_entry": 25719.0,
+      "mfe_price": 4148.7998046875,
+      "mae_price": 4148.7998046875
+    }
+  },
   "pending_orders": {},
   "last_known_price": {},
   "trade_history": [
@@ -4628,15 +4669,15 @@
     "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 9,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "total_pnl": -49097.90654709187,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
-    "performance_reason": "n=217, observed expectancy shrunk to -0.050R vs prior +0.125R -> trimming (0.60x)",
+    "performance_reason": "n=218, observed expectancy shrunk to -0.054R vs prior +0.125R -> trimming (0.60x)",
     "drawdown_scalar": 0.5,
-    "drawdown_reason": "drawdown 5.6% - sizing at 0.50x",
+    "drawdown_reason": "drawdown 5.8% - sizing at 0.50x",
     "raw_pct": 0.0012,
     "final_pct": 0.002,
     "clamped": true
