@@ -1,48 +1,8 @@
 {
-  "cash": 853424.6947956827,
+  "cash": 896088.0552577142,
   "initial_capital": 1000000,
   "equity_peak": 1009622.2267159987,
   "positions": {
-    "TATAELXSI.NS": {
-      "ticker": "TATAELXSI.NS",
-      "direction": "LONG",
-      "entry_price": 4148.7998046875,
-      "qty": 54,
-      "qty_open": 54,
-      "stop_loss": 4113.91,
-      "initial_stop": 4113.91,
-      "t1": 4175.0,
-      "t2": 4219.87,
-      "t1_fraction": 1.0,
-      "exit_cfg": {
-        "hold_to_square_off": true,
-        "use_target": true,
-        "use_breakeven_trail": false,
-        "use_time_stop": false,
-        "thesis_exits": true
-      },
-      "t1_done": false,
-      "trailed": false,
-      "risk_per_share": 34.89,
-      "atr": 34.89,
-      "margin": 44807.037890625004,
-      "entry_cost": 61.10483492558984,
-      "bars_held": 5,
-      "realised_pnl": 0.0,
-      "strategy": "MOM-v3",
-      "entry_time": "2026-12-07 12:15:53 IST",
-      "predicted_rr": null,
-      "entry_rsi": 80.5,
-      "entry_deviation_pct": 1.833,
-      "entry_atr_pct": 0.841,
-      "entry_rvol": 14.62,
-      "entry_gap_pct": null,
-      "entry_turnover_cr": 3.33,
-      "entry_stop_pct": 0.841,
-      "nifty_at_entry": 25719.0,
-      "mfe_price": 4148.7998046875,
-      "mae_price": 4120.0
-    },
     "SYRMA.NS": {
       "ticker": "SYRMA.NS",
       "direction": "LONG",
@@ -67,7 +27,7 @@
       "atr": 12.02,
       "margin": 52670.36076660157,
       "entry_cost": 67.68667207246851,
-      "bars_held": 0,
+      "bars_held": 1,
       "realised_pnl": 0.0,
       "strategy": "MOM-v3",
       "entry_time": "2026-12-07 13:31:21 IST",
@@ -80,17 +40,23 @@
       "entry_turnover_cr": 3.67,
       "entry_stop_pct": 0.717,
       "nifty_at_entry": 25748.599609375,
-      "mfe_price": 1677.4000244140625,
-      "mae_price": 1677.4000244140625
+      "mfe_price": 1677.5999755859375,
+      "mae_price": 1675.9000244140625
     }
   },
   "pending_orders": {},
   "last_known_price": {
     "TATAELXSI.NS": {
-      "close": 4124.89990234375,
-      "high": 4127.7001953125,
-      "low": 4122.89990234375,
-      "as_of": "2026-12-07T13:31:21.449349+05:30"
+      "close": 4110.0,
+      "high": 4114.0,
+      "low": 4109.2001953125,
+      "as_of": "2026-12-07T13:45:51.858005+05:30"
+    },
+    "SYRMA.NS": {
+      "close": 1677.0999755859375,
+      "high": 1677.5999755859375,
+      "low": 1675.9000244140625,
+      "as_of": "2026-12-07T13:45:51.858005+05:30"
     }
   },
   "trade_history": [
@@ -4671,6 +4637,27 @@
       "entry_rvol": 68.87,
       "entry_turnover_cr": 2.26,
       "entry_stop_pct": 0.863
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "direction": "LONG",
+      "entry_price": 4148.7998046875,
+      "exit_price": 4113.91,
+      "qty": 54,
+      "pnl": -2143.68,
+      "R_multiple": -1.14,
+      "reason": "stop_loss",
+      "partial": false,
+      "friction": 259.63,
+      "strategy": "MOM-v3",
+      "entry_time": "2026-12-07 12:15:53 IST",
+      "exit_time": "2026-12-07 13:45:51 IST",
+      "entry_rsi": 80.5,
+      "entry_deviation_pct": 1.833,
+      "entry_atr_pct": 0.841,
+      "entry_rvol": 14.62,
+      "entry_turnover_cr": 3.33,
+      "entry_stop_pct": 0.841
     }
   ],
   "daily_entry_count": {
@@ -4718,7 +4705,7 @@
     "2026-12-04": 9,
     "2026-12-07": 3
   },
-  "total_pnl": -49097.90654709187,
+  "total_pnl": -51241.58397568531,
   "last_sizing_decision": {
     "base_pct": 0.004,
     "performance_scalar": 0.6,
