@@ -18408,3 +18408,12 @@
 2026-12-07 13:46:36 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
 2026-12-07 13:46:36 | INFO    | engine.paper_trader_v2 | EXIT TATAELXSI.NS 54@Rs4113.91 | P&L Rs-2,144 (-1.14R) | friction Rs260 | stop_loss
 2026-12-07 13:46:36 | WARNING | __main__ | NOT TRADING: drawdown 6.0% >= 6% - manual restart required
+2026-12-07 14:01:14 | INFO    | __main__ | ================================================================
+2026-12-07 14:01:14 | INFO    | __main__ | Scan | 2026-12-07 14:01 IST
+2026-12-07 14:01:26 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-07 14:01:30 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-07 14:01:30 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-07 14:01:42 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-07 14:01:42 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-07 14:01:42 | WARNING | __main__ | NOT TRADING: drawdown 6.2% >= 6% - manual restart required
