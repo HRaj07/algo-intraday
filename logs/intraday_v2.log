@@ -19445,3 +19445,13 @@
 2026-12-11 15:01:39 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
 2026-12-11 15:01:39 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
 2026-12-11 15:01:39 | WARNING | __main__ | NOT TRADING: drawdown 6.2% >= 6% - manual restart required
+2026-12-11 15:15:51 | INFO    | __main__ | ================================================================
+2026-12-11 15:15:51 | INFO    | __main__ | Scan | 2026-12-11 15:15 IST
+2026-12-11 15:16:07 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-11 15:16:11 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-11 15:16:11 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-11 15:16:27 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-11 15:16:27 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-11 15:16:27 | INFO    | __main__ | EOD: {'equity': 946572.54, 'cash': 946572.54, 'open_positions': 0, 'pending_orders': 0, 'closed_trades': 220, 'win_rate_pct': 55.9, 'profit_factor': 0.76, 'total_friction': 73490.05, 'total_pnl': -53427.46, 'return_pct': -5.34}
+2026-12-11 15:16:27 | WARNING | __main__ | KILL SWITCH has tripped 18x in paper mode; latest {'date': '2026-12-07', 'pf': 0.672, 'n': 30, 'trade_count': 217} - live mode would be HALTED
