@@ -22677,3 +22677,12 @@
 2026-12-30 13:31:51 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
 2026-12-30 13:31:51 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
 2026-12-30 13:31:51 | WARNING | __main__ | NOT TRADING: drawdown 6.2% >= 6% - manual restart required
+2026-12-30 13:45:58 | INFO    | __main__ | ================================================================
+2026-12-30 13:45:58 | INFO    | __main__ | Scan | 2026-12-30 13:45 IST
+2026-12-30 13:46:16 | ERROR   | yfinance | $ICICIPRULI.NS: possibly delisted; no price data found  (period=20d)
+2026-12-30 13:46:21 | ERROR   | yfinance | 
+1 Failed download:
+2026-12-30 13:46:21 | ERROR   | yfinance | ['ICICIPRULI.NS']: possibly delisted; no price data found  (period=20d)
+2026-12-30 13:46:39 | INFO    | data.fetcher | Fetched 15min data for 211/212 tickers
+2026-12-30 13:46:39 | WARNING | data.fetcher | NO DATA for 1 symbol(s): ICICIPRULI.NS
+2026-12-30 13:46:39 | WARNING | __main__ | NOT TRADING: drawdown 6.2% >= 6% - manual restart required
